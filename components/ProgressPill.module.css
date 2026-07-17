@@ -1,0 +1,42 @@
+.pill {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 90;
+  background: var(--cream);
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+
+.label {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+}
+
+.dots {
+  display: flex;
+  gap: 5px;
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  .dots {
+    display: none;
+  }
+}

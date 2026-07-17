@@ -1,0 +1,36 @@
+.bar {
+  background: var(--ink);
+  overflow: hidden;
+  padding: 14px 0;
+  border-top: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: md-marquee 26s linear infinite;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding-right: 26px;
+}
+
+.label {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: 3.5px;
+  color: var(--cream);
+  white-space: nowrap;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}

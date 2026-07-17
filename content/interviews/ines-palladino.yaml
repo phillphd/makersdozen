@@ -1,0 +1,64 @@
+name: Ines Palladino
+slug: ines-palladino
+volume: 80
+date: 2026-07-06
+discipline: Design
+accent: blue
+bio: "Industrial designer making repairable household objects and publishing every schematic for free."
+location: Milwaukee, WI
+answers:
+  - q: 1
+    type: text
+    body: "Ines Palladino. Industrial designer. I make things you can fix with a butter knife."
+  - q: 2
+    type: text
+    body: "Watching my dad's toaster die because one $0.30 part was glued shut. I got angry in a way that turned out to be a career."
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Design the repair first.
+    kicker: The product will follow.
+  - q: 4
+    type: text
+    body: "A desk lamp with exactly eleven parts, all standard, all labeled inside the base. Four thousand people have built one from the free plans."
+  - q: 5
+    type: text
+    body: "Right-to-repair becoming a design brief instead of a lawsuit. We're close."
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: Ines & Dieter Rams
+    detail: "“Less, but fixable.”"
+  - q: 7
+    type: menu
+    items:
+      - label: "**Butter burger**, Wisconsin rules"
+      - label: Cheese curds, squeaky
+      - label: Old fashioned, brandy, obviously
+  - q: 8
+    type: text
+    body: "One prototype lamp — serial 001 — and my grandmother's sewing machine, which has outlived four of my products already. Point taken, nonna."
+  - q: 9
+    type: text
+    body: "The LEGO instruction booklets from 1994. No words, no confusion. Perfect documents."
+  - q: 10
+    type: lightning
+    style: block
+    body: The average pencil can draw a line 35 miles long.
+  - q: 11
+    type: lightning
+    style: script
+    body: Appliance repair, house calls.
+  - q: 12
+    type: text
+    body: "Every post includes the file. If you won't share the screws, don't share the render."
+  - q: 13
+    type: social
+    links:
+      - label: "@palladinoworks"
+        url: https://instagram.com/palladinoworks
+      - label: palladino.works
+        url: https://palladino.works
+    note: "All schematics free at the site. Send photos of your builds."

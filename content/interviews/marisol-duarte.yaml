@@ -1,0 +1,64 @@
+name: Marisol Duarte
+slug: marisol-duarte
+volume: 77
+date: 2026-07-01
+discipline: Illustration
+accent: gold
+bio: "Children's book illustrator painting bilingual picture books full of desert plants and bossy grandmothers."
+location: Tucson, AZ
+answers:
+  - q: 1
+    type: text
+    body: "Marisol Duarte. Illustrator of picture books, painter of cacti with opinions."
+  - q: 2
+    type: text
+    body: "The bookmobile came to our block every other Thursday. I wanted my name on a spine in that van more than I have ever wanted anything since."
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Draw for one kid.
+    kicker: Specific beats universal. Every single time.
+  - q: 4
+    type: text
+    body: "*La Siesta del Saguaro* — my first book that kept my grandmother's Spanish exactly as she spoke it, no italics, no glossary. Kids didn't need one."
+  - q: 5
+    type: text
+    body: "Picture books are getting weirder and I am thrilled. The gatekeepers finally trust kids again."
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: Marisol & Yuyi Morales
+    detail: "“One book, two abuelas, all the marigolds.”"
+  - q: 7
+    type: menu
+    items:
+      - label: "**Sonoran hot dog**, everything on it"
+      - label: Raspado, tamarindo, extra chamoy
+      - label: Abuela's café de olla
+  - q: 8
+    type: text
+    body: "One flat drawer: every thumbnail sketch from every book. The finals live at the publisher; the thinking lives with me."
+  - q: 9
+    type: text
+    body: "*The Snowy Day* by Ezra Jack Keats. That red snowsuit against the white. Sixty years old and still the bravest color choice in publishing."
+  - q: 10
+    type: lightning
+    style: block
+    body: Saguaros can take 75 years to grow their first arm.
+  - q: 11
+    type: lightning
+    style: script
+    body: Bookmobile driver.
+  - q: 12
+    type: text
+    body: "Process videos for the grown-ups, book recommendations for the kids, and absolutely no discourse."
+  - q: 13
+    type: social
+    links:
+      - label: "@marisoldibuja"
+        url: https://instagram.com/marisoldibuja
+      - label: marisolduarte.com
+        url: https://marisolduarte.com
+    note: "School visits: Arizona and anywhere the bookmobile goes."

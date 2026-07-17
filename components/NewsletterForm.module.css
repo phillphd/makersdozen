@@ -1,0 +1,71 @@
+.form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form input {
+  flex: 1;
+  min-width: 200px;
+  font-family: var(--font-karla), sans-serif;
+  font-size: 16px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  outline: none;
+}
+
+.inputDark {
+  border: 3px solid var(--cream);
+  background: var(--dark-2);
+  color: var(--cream);
+}
+
+.inputLight {
+  border: 3px solid var(--ink);
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.form button {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 15px;
+  border-radius: 12px;
+  padding: 13px 24px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.buttonDark {
+  background: var(--pink);
+  color: var(--ink);
+  border: 3px solid var(--pink);
+}
+
+.buttonDark:hover {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--cream);
+}
+
+.buttonLight {
+  background: var(--ink);
+  color: var(--cream);
+  border: 3px solid var(--ink);
+}
+
+.buttonLight:hover {
+  background: var(--blue);
+}
+
+.thanks {
+  font-size: 16px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.thanksDark {
+  color: var(--pink);
+}

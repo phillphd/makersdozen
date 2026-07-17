@@ -1,0 +1,61 @@
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 60px 28px 110px;
+  text-align: center;
+}
+
+.script {
+  font-family: var(--font-yellowtail), cursive;
+  font-size: clamp(36px, 4.5vw, 54px);
+  color: var(--blue);
+  transform: rotate(-3deg);
+  margin-bottom: -10px;
+}
+
+.title {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(44px, 7vw, 92px);
+  line-height: 0.96;
+  margin: 0 0 20px;
+  letter-spacing: -1px;
+  text-shadow: 6px 6px 0 var(--pink);
+}
+
+.mascot {
+  height: 220px;
+  width: auto;
+  animation: md-floaty 5s ease-in-out infinite;
+}
+
+.copy {
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 26px auto 40px;
+  max-width: 44ch;
+  color: var(--muted);
+}
+
+.cta {
+  display: inline-block;
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 16px;
+  background: var(--pink-deep);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 16px;
+  padding: 16px 34px;
+  text-decoration: none;
+  box-shadow: 6px 6px 0 var(--shadow);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.cta:hover {
+  background: var(--ink);
+  color: var(--cream);
+}

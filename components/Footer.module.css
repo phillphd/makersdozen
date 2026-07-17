@@ -1,0 +1,35 @@
+.rule {
+  height: 3px;
+  background: var(--ink);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -2px;
+}
+
+.badge {
+  height: 150px;
+  width: auto;
+  margin-top: -6px;
+}
+
+.sprinkles {
+  display: flex;
+  margin-top: -4px;
+}
+
+.sprinkles span {
+  width: 15px;
+  height: 44px;
+}
+
+.copyright {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 34px 0 40px;
+  text-align: center;
+  padding: 0 20px;
+}

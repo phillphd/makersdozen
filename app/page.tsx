@@ -1,66 +1,144 @@
-import Image from "next/image";
+import Link from "next/link";
+import Header from "@/components/Header";
+import Ticker from "@/components/Ticker";
+import Reveal from "@/components/Reveal";
+import FilterableGrid from "@/components/FilterableGrid";
+import NewsletterForm from "@/components/NewsletterForm";
+import { type CardData } from "@/components/MakerCard";
+import { ACCENT_HEX, getAllInterviews } from "@/lib/content";
+import { ASSETS } from "@/lib/assets";
 import styles from "./page.module.css";
 
-export default function Home() {
+export default function ArchivePage() {
+  const interviews = getAllInterviews();
+  const featured = interviews[0];
+  const catalog = interviews.slice(1);
+
+  const cards: CardData[] = catalog.map((i) => ({
+    slug: i.slug,
+    name: i.name,
+    initials: i.initials,
+    volumeLabel: i.volumeLabel,
+    dateShort: i.dateShort,
+    discipline: i.discipline,
+    colorHex: ACCENT_HEX[i.accent],
+    tilt: i.tilt,
+    hasAudio: i.hasAudio,
+  }));
+
+  const disciplines = [...new Set(catalog.map((i) => i.discipline))];
+
+  const ticker = [
+    `${interviews.length} MAKERS AND COUNTING`,
+    "13 QUESTIONS",
+    "13 ANSWERS",
+    "ALWAYS FRESH!",
+    "SERVED DAILY",
+    "TASTY BITE-SIZED INTERVIEWS",
+  ];
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <Header
+        ctaHref={`/interviews/${featured.slug}`}
+        ctaLabel="Latest interview →"
+      />
+
+      <section className={styles.hero}>
+        <div className={styles.heroScript}>the archive</div>
+        <h1 className={styles.heroTitle}>
+          Every maker.
+          <br />
+          Every dozen.
+        </h1>
+        <p className={styles.heroLede}>
+          {interviews.length} interviews served fresh since 2024 — the same
+          thirteen questions, a brand-new maker every day.
+        </p>
+        <div className={styles.heroArt}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={ASSETS.tags13}
+            alt="13 questions, 13 answers"
+            className={styles.heroTags}
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={ASSETS.mascotSit}
+            alt="Donut mascot thinking with a pencil"
+            className={styles.heroMascot}
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={ASSETS.pencil} alt="" className={styles.heroPencil} />
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <Ticker items={ticker} />
+
+      <section className={styles.featuredSection}>
+        <Reveal>
+          <Link href={`/interviews/${featured.slug}`} className={styles.featured}>
+            <div className={styles.featuredPortraitWrap}>
+              <div className={styles.featuredPortrait}>
+                {featured.portrait ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={featured.portrait}
+                    alt={`${featured.name} — portrait`}
+                    className={styles.portraitImg}
+                  />
+                ) : (
+                  <span
+                    className={styles.portraitFallback}
+                    style={{ background: ACCENT_HEX[featured.accent] }}
+                  >
+                    {featured.initials}
+                  </span>
+                )}
+              </div>
+              <span className={styles.freshBadge}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={ASSETS.badgeFresh} alt="Always fresh!" />
+              </span>
+            </div>
+            <div className={styles.featuredBody}>
+              <div className={styles.featuredMeta}>
+                <span className={styles.volBadge}>
+                  VOL. {featured.volumeLabel}
+                </span>
+                <span className={styles.freshDate}>
+                  FRESH TODAY — {featured.dateLong}
+                </span>
+              </div>
+              <p className={styles.sayHello}>say hello to</p>
+              <p className={styles.featuredName}>{featured.name}</p>
+              <p className={styles.featuredBio}>{featured.bio}</p>
+              <span className={styles.readCta}>Read the dozen →</span>
+            </div>
+          </Link>
+        </Reveal>
+      </section>
+
+      <FilterableGrid cards={cards} disciplines={disciplines} />
+
+      <section className={styles.newsletter}>
+        <div className={styles.newsletterInner}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={ASSETS.mascotRun}
+            alt="Donut mascot running with a maker pennant"
+            className={styles.newsletterMascot}
+          />
+          <div className={styles.newsletterCopy}>
+            <p className={styles.newsletterScript}>Served fresh to your inbox</p>
+            <p className={styles.newsletterLede}>
+              A new maker every morning. Sign up and never miss a tasty
+              interview.
+            </p>
+            <NewsletterForm variant="dark" />
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+    </>
   );
 }

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <circle cx="110" cy="110" r="104" fill="#262624"/>
+  <circle cx="110" cy="110" r="92" fill="none" stroke="#faf7ec" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <defs>
+    <path id="arcTop" d="M 110 110 m -76 0 a 76 76 0 1 1 152 0"/>
+    <path id="arcBottom" d="M 110 110 m -76 0 a 76 76 0 1 0 152 0"/>
+  </defs>
+  <text font-family="'Arial',sans-serif" font-weight="700" font-size="19" letter-spacing="4" fill="#faf7ec">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">THE MAKER&#8217;S DOZEN</textPath>
+  </text>
+  <text font-family="'Arial',sans-serif" font-weight="700" font-size="13" letter-spacing="3" fill="#ffb4d1">
+    <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">SERVED FRESH DAILY</textPath>
+  </text>
+  <g transform="translate(62,62)">
+    <circle cx="48" cy="48" r="40" fill="#f2b04a" stroke="#faf7ec" stroke-width="4"/>
+    <path d="M12 44 q6 -30 36 -32 q30 2 36 32 q-6 12 -13 9 q-7 -3 -11 4 q-5 9 -12 2 q-6 -6 -11 0 q-9 9 -14 0 q-4 -7 -11 -5 z" fill="#ffb4d1" stroke="#faf7ec" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="48" cy="50" r="11" fill="#262624" stroke="#faf7ec" stroke-width="3"/>
+  </g>
+</svg>

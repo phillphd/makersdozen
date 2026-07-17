@@ -1,0 +1,48 @@
+.awning {
+  background-position: left top;
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  height: 52px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 32px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.logoLink {
+  display: inline-flex;
+  text-decoration: none;
+}
+
+.logo {
+  height: 52px;
+  width: auto;
+}
+
+.cta {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  padding: 9px 20px;
+  background: var(--cream);
+  box-shadow: 3px 3px 0 var(--pink);
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.cta:hover {
+  background: var(--ink);
+  color: var(--cream);
+}

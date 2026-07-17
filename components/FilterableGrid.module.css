@@ -1,0 +1,91 @@
+.section {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 36px 28px 30px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 34px;
+}
+
+.title {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(24px, 3vw, 34px);
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.chips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+  background: var(--cream);
+  color: var(--ink);
+  transition: box-shadow 0.15s ease;
+}
+
+.chip:hover {
+  box-shadow: 3px 3px 0 var(--pink);
+}
+
+.chipActive {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.loadMore {
+  text-align: center;
+  padding: 36px 28px 100px;
+}
+
+.loadButton {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 16px;
+  background: var(--pink-deep);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 16px;
+  padding: 16px 34px;
+  cursor: pointer;
+  box-shadow: 6px 6px 0 var(--shadow);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.loadButton:hover {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.count {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 16px 0 0;
+}

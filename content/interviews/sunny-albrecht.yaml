@@ -1,0 +1,66 @@
+name: Sunny Albrecht
+slug: sunny-albrecht
+volume: 81
+date: 2026-07-07
+discipline: Music
+accent: gold
+bio: "Folk singer and instrument builder coaxing songs out of cigar-box guitars and porch acoustics."
+location: Asheville, NC
+answers:
+  - q: 1
+    type: text
+    body: "Sunny Albrecht. Songwriter, and builder of instruments that have no business sounding this good."
+  - q: 2
+    type: text
+    body: "My grandpa's porch had a guitar with five strings and nobody minded. Music was furniture. I just kept sitting on it."
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Sing in your own accent.
+    kicker: Borrowed voices don't hold up past the second album.
+  - q: 4
+    type: text
+    body: "A three-string guitar built from a cookie tin my late aunt mailed me. It only plays in D. Every song in D is hers now."
+  - q: 5
+    type: audio
+    variant: dark
+    duration: "2:21"
+    note: Sunny on tape hiss, porch reverb, and why imperfect rooms make honest records.
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: Sunny & Rhiannon Giddens
+    detail: "“One porch, two banjos, zero overdubs.”"
+  - q: 7
+    type: menu
+    items:
+      - label: "**Biscuits and gravy**, diner-thick"
+      - label: Fried okra, a mountain of it
+      - label: Sweet tea in the big mason jar
+  - q: 8
+    type: text
+    body: "The cookie-tin guitar. Everything else is wood and wire; that one's family."
+  - q: 9
+    type: text
+    body: "*O Brother, Where Art Thou?* — the radio-station scene. Constant sunshine, that one."
+  - q: 10
+    type: lightning
+    style: block
+    body: Banjos have a fifth string that starts halfway up the neck.
+  - q: 11
+    type: lightning
+    style: script
+    body: Park ranger.
+  - q: 12
+    type: text
+    body: "I treat it like a bulletin board at the general store. Show dates, new songs, somebody's lost dog. That's plenty."
+  - q: 13
+    type: social
+    links:
+      - label: "@sunnyontheporch"
+        url: https://instagram.com/sunnyontheporch
+      - label: sunnyalbrecht.com
+        url: https://sunnyalbrecht.com
+    note: "Porch shows monthly. Bring a chair."

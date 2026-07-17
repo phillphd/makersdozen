@@ -1,0 +1,66 @@
+name: Mabel Chow
+slug: mabel-chow
+volume: 83
+date: 2026-07-09
+discipline: Photography
+accent: green
+bio: "Film photographer documenting harbor towns and the last of the fishing fleets."
+location: Astoria, OR
+answers:
+  - q: 1
+    type: text
+    body: "Mabel Chow. Photographer. Medium format, mostly fog."
+  - q: 2
+    type: text
+    body: "My grandmother's photo albums from Hong Kong — every picture had the whole story on the back in pencil. I wanted to make pictures worth writing on."
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Stay for the bad weather.
+    kicker: Everyone else goes home. That's your shot.
+  - q: 4
+    type: text
+    body: "A portrait of a retiring crab boat captain, taken the morning he sold the boat. He keeps it above the till in his brother's bar. That's the whole point of the job."
+  - q: 5
+    type: audio
+    variant: dark
+    duration: "1:47"
+    note: Mabel on film scarcity, salt air vs. camera gear, and slow pictures in a fast decade.
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: Mabel & Rinko Kawauchi
+    detail: "“Two rolls each, one harbor, no talking until lunch.”"
+  - q: 7
+    type: menu
+    items:
+      - label: "**Dungeness crab**, straight off the boat"
+      - label: Sourdough, cold butter
+      - label: Black coffee from the cannery thermos
+  - q: 8
+    type: text
+    body: "The negatives binder, 2019–now. It's fireproof, but I don't trust the label."
+  - q: 9
+    type: text
+    body: "The dock scene in *Jaws*. Not the shark — the light."
+  - q: 10
+    type: lightning
+    style: block
+    body: Octopuses have three hearts.
+  - q: 11
+    type: lightning
+    style: script
+    body: Harbor pilot.
+  - q: 12
+    type: text
+    body: "One photo a week, no stories, no reels. If that ruins the algorithm's day, good."
+  - q: 13
+    type: social
+    links:
+      - label: "@mabelonfilm"
+        url: https://instagram.com/mabelonfilm
+      - label: mabelchow.photo
+        url: https://mabelchow.photo
+    note: "Prints available. Fog included at no charge."

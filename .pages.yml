@@ -1,0 +1,162 @@
+media:
+  input: public
+  output: /
+
+content:
+  - name: interviews
+    label: Interviews
+    type: collection
+    path: content/interviews
+    format: yaml
+    filename: "{fields.slug}.yaml"
+    view:
+      fields: [name, volume, date, discipline]
+      sort: [volume, date]
+      default:
+        sort: volume
+        order: desc
+    fields:
+      - name: name
+        label: Maker name
+        type: string
+        required: true
+      - name: slug
+        label: Slug
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9-]+$"
+          message: "Lowercase letters, numbers and dashes only"
+      - name: volume
+        label: Volume number
+        type: number
+        required: true
+      - name: date
+        label: Publish date
+        type: date
+        required: true
+      - name: discipline
+        label: Discipline
+        type: select
+        required: true
+        options:
+          values: [Illustration, Design, Music, Video, Photography]
+      - name: accent
+        label: Accent color
+        type: select
+        required: true
+        options:
+          values: [blue, purple, green, gold]
+      - name: bio
+        label: Bio (supports **bold**)
+        type: text
+        required: true
+      - name: location
+        label: Location
+        type: string
+      - name: portrait
+        label: Portrait
+        type: image
+      - name: galleryTitle
+        label: Gallery title (defaults to "Fresh out of the box")
+        type: string
+      - name: gallery
+        label: Gallery
+        type: object
+        list: true
+        fields:
+          - name: src
+            label: Image
+            type: image
+          - name: caption
+            label: Caption (supports **bold**)
+            type: string
+          - name: ratio
+            label: Aspect ratio
+            type: select
+            options:
+              values: ["4/5", "1/1", "3/2", "16/9"]
+      - name: answers
+        label: The thirteen answers
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question number (1–13)
+            type: number
+            required: true
+          - name: type
+            label: Presentation
+            type: select
+            required: true
+            options:
+              values: [text, moment, audio, menu, lightning, social]
+            description: >
+              text = standard bite · moment = full-bleed statement ·
+              audio = voice answer · menu = ticket list (Q7) ·
+              lightning = shouted one-liner (Q10/Q11) · social = links (Q13)
+          - name: body
+            label: Answer text (text/lightning)
+            type: text
+          - name: style
+            label: Style (moment: script/headline · lightning: block/script)
+            type: string
+          - name: accent
+            label: Accent (moment sections)
+            type: select
+            options:
+              values: [blue, purple, green, gold]
+          - name: quote
+            label: Quote / headline (moment)
+            type: string
+          - name: kicker
+            label: Kicker line (moment)
+            type: string
+          - name: detail
+            label: Detail paragraph (moment)
+            type: text
+          - name: variant
+            label: Audio layout (dark = full-bleed, light = inline)
+            type: select
+            options:
+              values: [dark, light]
+          - name: src
+            label: Audio file
+            type: file
+          - name: duration
+            label: Audio duration (e.g. 2:38)
+            type: string
+          - name: lead
+            label: Script lead-in (audio)
+            type: string
+          - name: note
+            label: Note under player (audio)
+            type: string
+          - name: title
+            label: Ticket title (menu, defaults "Order up!")
+            type: string
+          - name: subtitle
+            label: Ticket subtitle (menu)
+            type: string
+          - name: items
+            label: Menu items
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: Item
+                type: string
+          - name: footnote
+            label: Ticket footnote (menu)
+            type: string
+          - name: links
+            label: Links (social)
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: Label
+                type: string
+              - name: url
+                label: URL
+                type: string

@@ -1,0 +1,64 @@
+name: Dante Okafor
+slug: dante-okafor
+volume: 82
+date: 2026-07-08
+discipline: Illustration
+accent: purple
+bio: "Comics artist and inker building a sprawling afro-futurist saga one zine at a time."
+location: Atlanta, GA
+answers:
+  - q: 1
+    type: text
+    body: "Dante Okafor. Comics artist, inker, and self-appointed minister of zines."
+  - q: 2
+    type: text
+    body: "A stack of my uncle's 90s comics and a photocopier that worked if you hit it right. I've been stapling my own books since seventh grade."
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Draw the hands.
+    kicker: Stop hiding them in pockets. You'll thank yourself in ten years.
+  - q: 4
+    type: text
+    body: "Issue #7 of *Orbit Country* — the double-page spread of the space elevator over Lagos. Took three weeks. Worth every ruined brush."
+  - q: 5
+    type: text
+    body: "Riso-printed graphic novels sold straight to readers. Print is dead, long live print."
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: Dante & Janelle Monáe
+    detail: "“She writes the concept album. I draw the liner-notes universe. It ships as one object.”"
+  - q: 7
+    type: menu
+    items:
+      - label: "**Jollof rice**, my mom's, no substitutions"
+      - label: Suya, extra pepper
+      - label: A cold Malta with the good label
+  - q: 8
+    type: text
+    body: "The flat file with ten years of original pages. It has wheels. This is not an accident."
+  - q: 9
+    type: text
+    body: "*Into the Spider-Verse*. The halftone dots. I stand up and point every time."
+  - q: 10
+    type: lightning
+    style: block
+    body: Bic has sold over 100 billion pens.
+  - q: 11
+    type: lightning
+    style: script
+    body: Radio DJ, midnight shift.
+  - q: 12
+    type: text
+    body: "The comments section is not an editor. Post pages, answer kids, log off."
+  - q: 13
+    type: social
+    links:
+      - label: "@orbitcountry"
+        url: https://instagram.com/orbitcountry
+      - label: danteokafor.art
+        url: https://danteokafor.art
+    note: "Zine table at every con within a tank of gas."

@@ -1,0 +1,103 @@
+.playerDark,
+.playerLight {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-wrap: wrap;
+  border-radius: 20px;
+}
+
+.playerDark {
+  background: var(--dark-2);
+  border: 3px solid var(--cream);
+  padding: 24px 28px;
+}
+
+.playerLight {
+  background: var(--cream);
+  border: 3px solid var(--ink);
+  padding: 22px 26px;
+  gap: 24px;
+  box-shadow: 8px 8px 0 var(--purple);
+}
+
+.playerDark button,
+.playerLight button {
+  border-radius: 50%;
+  cursor: pointer;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 4px;
+  color: var(--ink);
+  transition: transform 0.15s ease;
+}
+
+.playerDark button:hover,
+.playerLight button:hover {
+  transform: scale(1.06);
+}
+
+.playerDark button:active,
+.playerLight button:active {
+  transform: scale(0.96);
+}
+
+.buttonDark {
+  width: 84px;
+  height: 84px;
+  background: var(--pink);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--blue);
+  font-size: 26px;
+}
+
+.buttonLight {
+  width: 72px;
+  height: 72px;
+  background: var(--gold);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--pink);
+  font-size: 22px;
+}
+
+.wave {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 64px;
+}
+
+.playerLight .wave {
+  height: 54px;
+}
+
+.wave span {
+  flex: 1;
+  border-radius: 4px;
+  transform-origin: center;
+  animation: md-wave 0.7s ease-in-out infinite alternate;
+}
+
+.barDark {
+  background: var(--blue);
+}
+
+.barLight {
+  background: var(--purple);
+}
+
+.time {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  font-size: 19px;
+  letter-spacing: 2px;
+  flex: none;
+}
+
+.playerLight .time {
+  font-size: 18px;
+}

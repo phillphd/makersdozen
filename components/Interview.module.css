@@ -1,0 +1,645 @@
+/* ============ Standard bite ============ */
+
+.bite {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 72px 28px;
+  display: grid;
+  grid-template-columns: 104px 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 640px) {
+  .bite {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+.badge {
+  width: 80px;
+  height: 80px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--cream);
+  box-shadow: 4px 4px 0 var(--shadow);
+}
+
+.badgeNum {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.badgeWord {
+  font-family: var(--font-oswald), sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.biteQuestion {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: clamp(22px, 3vw, 32px);
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.biteBody {
+  font-size: 20px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ============ Sprinkle divider ============ */
+
+.divider {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px 0 42px;
+}
+
+.divider span {
+  width: 22px;
+  height: 7px;
+  border-radius: 4px;
+}
+
+/* ============ Full-bleed moment ============ */
+
+.moment {
+  color: var(--cream);
+  min-height: 82vh;
+  display: grid;
+  place-items: center;
+  padding: 110px 28px;
+  text-align: center;
+}
+
+.moment > div {
+  max-width: 1000px;
+}
+
+.momentPill {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 3px;
+  border: 2px solid var(--cream);
+  border-radius: 999px;
+  padding: 7px 18px;
+}
+
+.momentQuestion {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: clamp(17px, 2vw, 22px);
+  letter-spacing: 3px;
+  margin: 34px 0 10px;
+  opacity: 0.9;
+}
+
+.momentQuote {
+  font-family: var(--font-yellowtail), cursive;
+  font-size: clamp(52px, 8.5vw, 118px);
+  line-height: 1.12;
+  margin: 18px 0 22px;
+  transform: rotate(-2deg);
+  text-shadow: 5px 5px 0 var(--shadow-strong);
+}
+
+.momentHeadline {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(52px, 8vw, 116px);
+  line-height: 1;
+  margin: 14px 0 0;
+  text-shadow: 6px 6px 0 rgba(38, 38, 36, 0.32);
+}
+
+.momentAmp {
+  font-family: var(--font-yellowtail), cursive;
+  color: var(--gold);
+  font-size: clamp(40px, 5vw, 70px);
+  line-height: 1;
+  margin: 6px 0;
+  transform: rotate(-3deg);
+}
+
+.momentKicker {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-size: clamp(15px, 1.8vw, 20px);
+  margin: 0;
+}
+
+.momentDetail {
+  font-size: clamp(18px, 2vw, 22px);
+  margin: 30px auto 0;
+  max-width: 52ch;
+  line-height: 1.6;
+}
+
+/* ============ Audio — dark full-bleed ============ */
+
+.audioDark {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 110px 28px;
+}
+
+.audioDark > div {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.audioDarkMeta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.audioDarkPill {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 3px;
+  background: var(--blue);
+  color: var(--cream);
+  padding: 7px 16px;
+  border-radius: 10px;
+  transform: rotate(-3deg);
+}
+
+.audioDarkTag {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 3px;
+  opacity: 0.65;
+}
+
+.audioDarkQuestion {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: clamp(24px, 3.4vw, 38px);
+  line-height: 1.2;
+  margin: 24px 0 6px;
+}
+
+.audioDarkLead {
+  font-family: var(--font-yellowtail), cursive;
+  color: var(--gold);
+  font-size: clamp(28px, 3.4vw, 40px);
+  margin: 2px 0 34px;
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+
+.audioDarkNote {
+  font-size: 16px;
+  color: var(--muted-dark);
+  margin: 18px 0 0;
+}
+
+/* ============ Audio — light bite ============ */
+
+.audioLightLead {
+  font-family: var(--font-yellowtail), cursive;
+  color: var(--purple);
+  font-size: 30px;
+  margin: 0 0 26px;
+  transform: rotate(-1.5deg);
+  display: inline-block;
+}
+
+.audioLightNote {
+  font-size: 16px;
+  color: var(--muted);
+  margin: 14px 0 0;
+}
+
+/* ============ Menu ticket ============ */
+
+.menu {
+  background: var(--gold);
+  padding: 110px 28px;
+  display: grid;
+  place-items: center;
+}
+
+.menuInner {
+  max-width: 900px;
+  text-align: center;
+}
+
+.menuPill {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 3px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 7px 18px;
+  color: var(--ink);
+}
+
+.menuQuestion {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: clamp(17px, 2vw, 22px);
+  letter-spacing: 3px;
+  margin: 32px auto 44px;
+  max-width: 44ch;
+  color: var(--ink);
+}
+
+.ticket {
+  background: var(--cream);
+  color: var(--ink);
+  width: min(560px, 100%);
+  margin: 0 auto;
+  border: 3px solid var(--ink);
+  border-radius: 6px;
+  padding: 38px 36px 30px;
+  transform: rotate(-1.5deg);
+  box-shadow: 12px 12px 0 rgba(38, 38, 36, 0.25);
+  text-align: left;
+}
+
+.ticketScript {
+  font-family: var(--font-yellowtail), cursive;
+  font-size: 40px;
+  margin: 0;
+  text-align: center;
+  transform: rotate(-2deg);
+}
+
+.ticketSub {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  letter-spacing: 4px;
+  font-size: 13px;
+  text-align: center;
+  margin: 6px 0 26px;
+  border-bottom: 3px dashed var(--ink);
+  padding-bottom: 20px;
+}
+
+.ticketItems {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 18px;
+}
+
+.ticketItem {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.ticketLeader {
+  flex: 1;
+  border-bottom: 3px dotted rgba(38, 38, 36, 0.33);
+}
+
+.ticketPrice {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+}
+
+.ticketFoot {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  letter-spacing: 3px;
+  font-size: 12px;
+  text-align: center;
+  margin: 30px 0 0;
+  border-top: 3px dashed var(--ink);
+  padding-top: 18px;
+}
+
+/* ============ Gallery ============ */
+
+.gallery {
+  background: var(--pink-deep);
+  padding: 96px 28px 110px;
+  border-top: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+}
+
+.galleryInner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.galleryHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 26px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.galleryScript {
+  font-family: var(--font-yellowtail), cursive;
+  font-size: clamp(46px, 6vw, 76px);
+  margin: 0;
+  transform: rotate(-2deg);
+}
+
+.gallerySub {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 15px;
+  margin: 10px 0 0;
+}
+
+.galleryBox {
+  height: 120px;
+  width: auto;
+  transform: rotate(6deg);
+  animation: md-floaty 5s ease-in-out infinite;
+}
+
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 34px;
+  margin-top: 56px;
+  align-items: start;
+}
+
+.galleryFigure {
+  margin: 0;
+  background: var(--cream);
+  border: 3px solid var(--ink);
+  padding: 12px 12px 14px;
+  box-shadow: 8px 8px 0 var(--shadow-strong);
+}
+
+.galleryFrame {
+  position: relative;
+  overflow: hidden;
+}
+
+.galleryImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.galleryPlaceholder {
+  position: absolute;
+  inset: 0;
+  opacity: 0.85;
+}
+
+.galleryCaption {
+  font-size: 14px;
+  margin-top: 12px;
+  line-height: 1.4;
+}
+
+/* ============ Lightning round ============ */
+
+.lightning {
+  background: var(--green);
+  color: var(--cream);
+  padding: 110px 28px;
+  text-align: center;
+  border-top: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+}
+
+.lightningInner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.lightningHead {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.pennantLeft {
+  height: 74px;
+  width: auto;
+  transform: scaleX(-1) rotate(-6deg);
+  animation: md-wiggle 3s ease-in-out infinite;
+}
+
+.pennantRight {
+  height: 74px;
+  width: auto;
+  transform: rotate(6deg);
+  animation: md-wiggle 3s ease-in-out 0.4s infinite;
+}
+
+.lightningTitle {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(34px, 5vw, 56px);
+  letter-spacing: 2px;
+  margin: 0;
+  text-shadow: 4px 4px 0 rgba(38, 38, 36, 0.3);
+}
+
+.lightningItem {
+  margin-top: 84px;
+}
+
+.lightningKicker {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: clamp(15px, 1.8vw, 19px);
+  margin: 0 0 14px;
+  opacity: 0.9;
+}
+
+.lightningBlock {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(34px, 5.4vw, 72px);
+  line-height: 1.06;
+  margin: 0;
+  text-shadow: 5px 5px 0 rgba(38, 38, 36, 0.3);
+}
+
+.lightningScript {
+  font-family: var(--font-yellowtail), cursive;
+  font-size: clamp(56px, 9vw, 128px);
+  line-height: 1;
+  margin: 0;
+  transform: rotate(-2deg);
+  text-shadow: 5px 5px 0 rgba(38, 38, 36, 0.3);
+}
+
+/* ============ Social ============ */
+
+.social {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 110px 28px 130px;
+  overflow: clip;
+}
+
+.socialInner {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 40px;
+  align-items: end;
+}
+
+@media (max-width: 760px) {
+  .socialInner {
+    grid-template-columns: 1fr;
+  }
+}
+
+.socialScript {
+  font-family: var(--font-yellowtail), cursive;
+  color: var(--gold);
+  font-size: clamp(34px, 4vw, 50px);
+  margin: 0 0 4px;
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+
+.socialQuestion {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: clamp(20px, 2.6vw, 28px);
+  letter-spacing: 2px;
+  margin: 0 0 38px;
+}
+
+.socialLinks {
+  display: flex;
+  flex-direction: column;
+}
+
+.socialLink,
+.socialLinkAlt {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(30px, 4.6vw, 58px);
+  color: var(--cream);
+  text-decoration: none;
+  padding: 22px 0;
+  border-top: 2px solid var(--dark-line);
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  transition: color 0.15s ease, padding-left 0.2s ease;
+}
+
+.socialLink:hover {
+  color: var(--pink);
+  padding-left: 14px;
+}
+
+.socialLinkAlt:hover {
+  color: var(--blue);
+  padding-left: 14px;
+}
+
+.socialArrow {
+  font-size: 0.6em;
+}
+
+.socialNote {
+  border-top: 2px solid var(--dark-line);
+  padding: 22px 0 0;
+  font-size: 17px;
+  color: var(--muted-dark);
+}
+
+.socialMascot {
+  height: min(280px, 26vw);
+  width: auto;
+  animation: md-floaty 4s ease-in-out infinite;
+}
+
+/* ============ Outro ============ */
+
+.outro {
+  padding: 110px 28px 70px;
+  text-align: center;
+}
+
+.outroMascot {
+  height: 230px;
+  width: auto;
+  animation: md-floaty 5s ease-in-out infinite;
+}
+
+.outroTitle {
+  font-family: var(--font-oswald), sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(26px, 3.6vw, 40px);
+  letter-spacing: 1px;
+  margin: 30px 0 8px;
+}
+
+.outroLede {
+  font-size: 19px;
+  margin: 0 0 44px;
+  color: var(--muted);
+}
+
+.outroCard {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--pink-deep);
+  border: 3px solid var(--ink);
+  border-radius: 22px;
+  padding: 30px 34px;
+  box-shadow: 8px 8px 0 var(--shadow);
+  max-width: min(460px, 90vw);
+}
+
+.outroScript {
+  font-family: var(--font-yellowtail), cursive;
+  font-size: 34px;
+  margin: 0;
+  transform: rotate(-2deg);
+}
+
+.outroCopy {
+  font-size: 16px;
+  margin: -4px 0 6px;
+}

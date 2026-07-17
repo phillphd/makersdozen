@@ -1,0 +1,64 @@
+name: Lila Beaumont
+slug: lila-beaumont
+volume: 75
+date: 2026-06-29
+discipline: Design
+accent: green
+bio: "Textile designer weaving climate data into tapestries — every row a day, every color a degree."
+location: Providence, RI
+answers:
+  - q: 1
+    type: text
+    body: "Lila Beaumont. Textile designer. I weave spreadsheets, technically."
+  - q: 2
+    type: text
+    body: "I inherited my great-aunt's loom and a filing cabinet of her weather diaries on the same day. The two projects introduced themselves to each other."
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Let the data pick the palette.
+    kicker: Your job is the loom, not the lie.
+  - q: 4
+    type: text
+    body: "*A Century of Augusts* — 100 years of temperature records for my hometown, woven as one continuous 30-foot bolt. You can see the last two decades from across the room. That's the point."
+  - q: 5
+    type: text
+    body: "Data physicalization in public buildings. A tapestry in a lobby says what a dashboard never will."
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: Lila & Anni Albers
+    detail: "“One warp, a hundred years of weather, no explanations posted.”"
+  - q: 7
+    type: menu
+    items:
+      - label: "**Clam chowder**, clear broth, fight me"
+      - label: Brown bread from the can, toasted
+      - label: Coffee milk, Rhode Island's finest idea
+  - q: 8
+    type: text
+    body: "The weather diaries. The loom is heavy oak — it can survive a fire better than paper from 1923 can."
+  - q: 9
+    type: text
+    body: "The title sequence of *Severance*. Data as dread, beautifully kerned."
+  - q: 10
+    type: lightning
+    style: block
+    body: Rhode Island is neither a road nor an island.
+  - q: 11
+    type: lightning
+    style: script
+    body: Lighthouse archivist.
+  - q: 12
+    type: text
+    body: "Every post shows the data source in the first line. Beauty gets attention; the citation keeps it honest."
+  - q: 13
+    type: social
+    links:
+      - label: "@lilaweaves"
+        url: https://instagram.com/lilaweaves
+      - label: lilabeaumont.studio
+        url: https://lilabeaumont.studio
+    note: "Commissions: one per season. The loom sets the pace."

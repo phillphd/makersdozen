@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# The Maker's Dozen
 
-## Getting Started
+Tasty bite-sized interviews with creatives, served fresh daily. The same
+thirteen questions, a brand-new maker every day.
 
-First, run the development server:
+Built with Next.js (App Router, static generation). Content is plain YAML
+in the repo — no database, no CMS server.
+
+## Develop
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev       # http://localhost:3000
+npm run build     # production build (all pages statically generated)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## How content works
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **One YAML file per interview** in `content/interviews/<slug>.yaml`.
+  See `ramona-vega.yaml` for a fully-featured example (gallery, audio,
+  every answer type).
+- **The 13 questions** live once in `content/questions.ts` — interviews
+  only store answers plus a per-answer presentation `type`:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+  | type | renders as |
+  | --- | --- |
+  | `text` | standard "bite" with numbered badge |
+  | `moment` | full-bleed color section (`style: script` or `headline`) |
+  | `audio` | voice answer (`variant: dark` full-bleed or `light` inline) |
+  | `menu` | the Q7 "final meal" ticket |
+  | `lightning` | Q10/Q11 shouted one-liners (consecutive ones group into the green section) |
+  | `social` | Q13 "where to find them" links |
 
-## Learn More
+- Portraits go in `public/images/`, audio in `public/audio/`, and the
+  newest `volume` automatically becomes the featured "fresh today"
+  interview on the landing page.
+- `**bold**` is supported in bios, text answers, captions, and menu items.
 
-To learn more about Next.js, take a look at the following resources:
+## Editing UI (Pages CMS — free)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`.pages.yml` describes the content model for [Pages CMS](https://pagescms.org):
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push this repo to GitHub.
+2. Sign in at [app.pagescms.org](https://app.pagescms.org) with GitHub and
+   grant it access to the repo.
+3. Edit interviews in a friendly form UI — every save is a commit, which
+   triggers a fresh deploy.
 
-## Deploy on Vercel
+## Deploy (Vercel — free Hobby tier)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push to GitHub.
+2. [vercel.com/new](https://vercel.com/new) → import the repo → deploy
+   (defaults are correct; it's a plain Next.js app).
+3. Add a custom domain under Project → Settings → Domains when ready.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Brand assets
+
+`lib/assets.ts` is the single map of asset paths. The original design
+PNGs live in the Claude Design project ("The Maker's Dozen Website");
+entries currently pointing at `.svg` files are stand-ins recreated in the
+brand style because those PNGs exceeded the design-project export cap.
+To swap in an original: export it from claude.ai/design, drop it in
+`public/assets/`, and flip the extension in `lib/assets.ts`.
+
+## Still stubbed
+
+- **Newsletter**: the form UI is real but doesn't submit anywhere yet.
+  Recommended: [Buttondown](https://buttondown.com) (free < 100
+  subscribers) — swap the handler in `components/NewsletterForm.tsx`.
+- **Portraits/audio**: seed interviews use styled placeholders; drop real
+  files in `public/images/` / `public/audio/` and reference them from the
+  YAML.
