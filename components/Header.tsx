@@ -19,7 +19,7 @@ export default function Header({ ctaHref, ctaLabel }: HeaderProps) {
         <Link href="/" className={styles.logoLink}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={ASSETS.logoHorizontal}
+            src={ASSETS.logoWordmarkShort}
             alt="The Maker's Dozen — tasty bite-sized interviews"
             className={styles.logo}
           />

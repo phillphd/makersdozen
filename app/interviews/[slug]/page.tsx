@@ -102,8 +102,8 @@ export default async function InterviewPage({ params }: PageProps) {
           <img src={ASSETS.pennant} alt="" className={styles.pennant} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={ASSETS.mascotPresent}
-            alt="The Maker's Dozen donut mascot"
+            src={ASSETS.mascotGesture}
+            alt="Dozey, The Maker's Dozen donut mascot"
             className={styles.heroMascot}
           />
         </div>

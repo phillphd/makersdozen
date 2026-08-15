@@ -17,13 +17,9 @@
 }
 
 .sprinkles {
-  display: flex;
-  margin-top: -4px;
-}
-
-.sprinkles span {
-  width: 15px;
   height: 44px;
+  width: auto;
+  margin-top: -4px;
 }
 
 .copyright {

@@ -44,25 +44,9 @@ a:hover {
   color: var(--ink);
 }
 
-@keyframes md-marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
-@keyframes md-floaty {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-}
-
-@keyframes md-wiggle {
-  0%, 100% { transform: rotate(-3deg); }
-  50% { transform: rotate(3deg); }
-}
-
-@keyframes md-wave {
-  from { transform: scaleY(0.28); }
-  to { transform: scaleY(1); }
-}
+/* NOTE: component animations define their @keyframes inside their own
+   CSS Module files — CSS Modules localize animation names, so global
+   keyframes here would never match module references. */
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

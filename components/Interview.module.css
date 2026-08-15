@@ -1,3 +1,14 @@
+/* Defined here (not globals.css) because CSS Modules localize animation names */
+@keyframes md-floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes md-wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
 /* ============ Standard bite ============ */
 
 .bite {

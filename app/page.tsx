@@ -7,6 +7,7 @@ import NewsletterForm from "@/components/NewsletterForm";
 import { type CardData } from "@/components/MakerCard";
 import { ACCENT_HEX, getAllInterviews } from "@/lib/content";
 import { ASSETS } from "@/lib/assets";
+import { bold } from "@/lib/richtext";
 import styles from "./page.module.css";
 
 export default function ArchivePage() {
@@ -64,8 +65,8 @@ export default function ArchivePage() {
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={ASSETS.mascotSit}
-            alt="Donut mascot thinking with a pencil"
+            src={ASSETS.mascotPencil}
+            alt="Dozey the donut mascot strolling with a pencil"
             className={styles.heroMascot}
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -112,7 +113,7 @@ export default function ArchivePage() {
               </div>
               <p className={styles.sayHello}>say hello to</p>
               <p className={styles.featuredName}>{featured.name}</p>
-              <p className={styles.featuredBio}>{featured.bio}</p>
+              <p className={styles.featuredBio}>{bold(featured.bio)}</p>
               <span className={styles.readCta}>Read the dozen →</span>
             </div>
           </Link>
@@ -125,8 +126,8 @@ export default function ArchivePage() {
         <div className={styles.newsletterInner}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={ASSETS.mascotRun}
-            alt="Donut mascot running with a maker pennant"
+            src={ASSETS.mascotJump}
+            alt="Dozey the donut mascot jumping for joy"
             className={styles.newsletterMascot}
           />
           <div className={styles.newsletterCopy}>

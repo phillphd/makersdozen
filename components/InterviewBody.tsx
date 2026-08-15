@@ -300,8 +300,8 @@ function Social({ answer }: { answer: Extract<Answer, { type: "social" }> }) {
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={ASSETS.mascotRun}
-          alt="Donut mascot running with a maker pennant"
+          src={ASSETS.mascotPennant}
+          alt="Dozey the donut mascot marching with a MAKER pennant"
           className={styles.socialMascot}
         />
       </div>

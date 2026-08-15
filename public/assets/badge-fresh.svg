@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <g transform="rotate(-6 100 100)">
-    <path d="M100 6 L114 34 L144 16 L146 49 L179 42 L167 73 L198 84 L172 105 L194 130 L161 135 L170 168 L138 158 L132 191 L108 167 L88 194 L76 163 L46 178 L48 145 L15 148 L32 120 L2 104 L31 88 L14 60 L47 61 L42 28 L73 40 L82 8 Z" fill="#e7b031" stroke="#262624" stroke-width="5" stroke-linejoin="round"/>
-    <text x="100" y="92" text-anchor="middle" font-family="'Arial Black','Arial',sans-serif" font-weight="900" font-size="27" fill="#262624" transform="rotate(-4 100 100)">ALWAYS</text>
-    <text x="100" y="124" text-anchor="middle" font-family="'Arial Black','Arial',sans-serif" font-weight="900" font-size="27" fill="#faf7ec" stroke="#262624" stroke-width="1" transform="rotate(-4 100 100)">FRESH!</text>
-  </g>
-</svg>

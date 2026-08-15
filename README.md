@@ -55,12 +55,13 @@ npm run build     # production build (all pages statically generated)
 
 ## Brand assets
 
-`lib/assets.ts` is the single map of asset paths. The original design
-PNGs live in the Claude Design project ("The Maker's Dozen Website");
-entries currently pointing at `.svg` files are stand-ins recreated in the
-brand style because those PNGs exceeded the design-project export cap.
-To swap in an original: export it from claude.ai/design, drop it in
-`public/assets/`, and flip the extension in `lib/assets.ts`.
+`lib/assets.ts` is the single map of asset paths. Originals live in the
+brand folder (Illustrator SVG exports). Pure-vector files ship as SVG;
+texture-heavy illustrations (whose grain effects embed multi-MB rasters)
+ship as **@2x PNG renders** sized for their display slot — re-render from
+the originals (e.g. `qlmanage -t -s <2x-max-dimension>`) if a slot's
+display size grows. `Logo-Full.svg` (~19 MB) is intentionally not used
+on the site.
 
 ## Still stubbed
 
