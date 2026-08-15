@@ -4,28 +4,52 @@
 }
 
 .inner {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   margin-top: -2px;
 }
 
+/* Runs from behind the badge's lower half to the very bottom of the page. */
+.rainbow {
+  position: absolute;
+  top: 72px;
+  bottom: 0;
+  left: 50%;
+  width: 64px;
+  transform: translateX(-50%);
+  background-repeat: repeat-y;
+  background-size: 100% auto;
+}
+
 .badge {
+  position: relative;
+  z-index: 1;
   height: 150px;
   width: auto;
   margin-top: -6px;
 }
 
-.sprinkles {
-  height: 44px;
-  width: auto;
-  margin-top: -4px;
-}
-
+/* Sits on the rainbow; the solid cream halo "breaks" the stripes. */
 .copyright {
-  font-size: 14px;
-  color: var(--muted);
-  margin: 34px 0 40px;
+  position: relative;
+  z-index: 1;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 52px 0 72px;
   text-align: center;
   padding: 0 20px;
+  text-shadow:
+    4px 0 0 var(--cream),
+    -4px 0 0 var(--cream),
+    0 4px 0 var(--cream),
+    0 -4px 0 var(--cream),
+    4px 4px 0 var(--cream),
+    -4px -4px 0 var(--cream),
+    4px -4px 0 var(--cream),
+    -4px 4px 0 var(--cream),
+    7px 0 0 var(--cream),
+    -7px 0 0 var(--cream);
 }

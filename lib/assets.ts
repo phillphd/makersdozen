@@ -10,14 +10,16 @@
 export const ASSETS = {
   /** Multicolor scalloped canopy strip (header, repeat-x @ 52px tall) */
   awning: "/assets/awning.webp",
-  /** Script wordmark + tagline (header) */
-  logoWordmark: "/assets/logo-wordmark.svg",
-  /** Script wordmark without tagline (tight spots) */
+  /**
+   * Wordmark/badge lockups whose taglines are live <text> in Bebas Kai /
+   * Redondo Ave ship as PNG renders (made with those fonts installed);
+   * visitors don't have the fonts, so the SVGs would fall back badly.
+   * The short wordmark is fully outlined, so it stays vector.
+   */
+  logoWordmark: "/assets/logo-wordmark.png",
   logoWordmarkShort: "/assets/logo-wordmark-short.svg",
-  /** Stacked script lockup */
-  logoStacked: "/assets/logo-stacked.svg",
-  /** Scalloped circle badge with wordmark (footer) */
-  logoBadge: "/assets/logo-badge.svg",
+  logoStacked: "/assets/logo-stacked.png",
+  logoBadge: "/assets/logo-badge.png",
   /** "Always Fresh!" starburst sticker */
   badgeFresh: "/assets/badge-fresh.png",
   /** MAKER pennant sticker */
