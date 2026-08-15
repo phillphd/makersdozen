@@ -9,7 +9,7 @@
  */
 export const ASSETS = {
   /** Multicolor scalloped canopy strip (header, repeat-x @ 52px tall) */
-  awning: "/assets/awning.png",
+  awning: "/assets/awning.webp",
   /** Script wordmark + tagline (header) */
   logoWordmark: "/assets/logo-wordmark.svg",
   /** Script wordmark without tagline (tight spots) */
@@ -29,15 +29,15 @@ export const ASSETS = {
   /** "13 questions / 13 answers" tag pair */
   tags13: "/assets/tags-13.png",
   /** Dozey walking with a pencil (archive hero) */
-  mascotPencil: "/assets/mascot-pencil.png",
+  mascotPencil: "/assets/mascot-pencil.webp",
   /** Dozey marching with the MAKER pennant (social section) */
-  mascotPennant: "/assets/mascot-pennant.png",
+  mascotPennant: "/assets/mascot-pennant.webp",
   /** Dozey mid-jump, celebrating (newsletter) */
   mascotJump: "/assets/mascot-jump.svg",
   /** Dozey presenting, ta-da (interview hero) */
   mascotGesture: "/assets/mascot-gesture.svg",
   /** Dozey holding the open (empty) box (outro, 404) */
-  mascotBox: "/assets/mascot-box.png",
+  mascotBox: "/assets/mascot-box.webp",
   /** Four-color sprinkle bars (footer) */
   rainbow: "/assets/rainbow.png",
 } as const;

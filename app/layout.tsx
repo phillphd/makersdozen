@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Yellowtail, Oswald, Karla } from "next/font/google";
 import Footer from "@/components/Footer";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const yellowtail = Yellowtail({
@@ -23,12 +24,25 @@ const karla = Karla({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "The Maker's Dozen — Tasty bite-sized interviews",
-    template: "%s · The Maker's Dozen",
+    default: `${SITE_NAME} — Tasty bite-sized interviews`,
+    template: `%s · ${SITE_NAME}`,
   },
-  description:
-    "Tasty bite-sized interviews with creatives, served fresh daily. The same thirteen questions, a brand-new maker every day.",
+  description: SITE_DESCRIPTION,
+  alternates: {
+    types: { "application/rss+xml": "/feed.xml" },
+  },
+  openGraph: {
+    siteName: SITE_NAME,
+    type: "website",
+    locale: "en_US",
+    title: `${SITE_NAME} — ${SITE_TAGLINE}`,
+    description: SITE_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({

@@ -63,11 +63,27 @@ the originals (e.g. `qlmanage -t -s <2x-max-dimension>`) if a slot's
 display size grows. `Logo-Full.svg` (~19 MB) is intentionally not used
 on the site.
 
-## Still stubbed
+## Newsletter (Buttondown)
 
-- **Newsletter**: the form UI is real but doesn't submit anywhere yet.
-  Recommended: [Buttondown](https://buttondown.com) (free < 100
-  subscribers) — swap the handler in `components/NewsletterForm.tsx`.
+Signups go to the `mof1podcast` Buttondown account (endpoint configured
+in `lib/site.ts`). With JS, the form submits through `/api/subscribe`
+(a same-origin proxy that reads Buttondown's real response); when
+Buttondown wants more than a bare POST — spam challenge, duplicate — or
+when JS is off, the form falls back to a classic POST to Buttondown's
+own hosted flow.
+
+## Feeds & sharing
+
+- RSS at `/feed.xml`, sitemap at `/sitemap.xml`, robots at `/robots.txt`.
+- Per-interview Open Graph images are generated at build time
+  (`app/interviews/[slug]/opengraph-image.tsx`) with brand fonts fetched
+  from Google Fonts during the build.
+- Set `NEXT_PUBLIC_SITE_URL` (e.g. `https://makersdozen.com`) in Vercel
+  once the domain exists so feeds/OG URLs use it; until then the Vercel
+  production URL is used.
+
+## Still placeholder
+
 - **Portraits/audio**: seed interviews use styled placeholders; drop real
   files in `public/images/` / `public/audio/` and reference them from the
   YAML.

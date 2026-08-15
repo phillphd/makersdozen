@@ -21,9 +21,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const interview = getInterview(slug);
   if (!interview) return {};
+  const title = `${interview.name} — Vol. ${interview.volumeLabel}`;
+  const description = interview.bio.replace(/\*\*/g, "");
   return {
-    title: `${interview.name} — Vol. ${interview.volumeLabel}`,
-    description: interview.bio.replace(/\*\*/g, ""),
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      type: "article",
+      publishedTime: `${interview.date}T08:00:00Z`,
+    },
   };
 }
 
