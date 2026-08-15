@@ -41,15 +41,5 @@
   margin: 52px 0 72px;
   text-align: center;
   padding: 0 20px;
-  text-shadow:
-    4px 0 0 var(--cream),
-    -4px 0 0 var(--cream),
-    0 4px 0 var(--cream),
-    0 -4px 0 var(--cream),
-    4px 4px 0 var(--cream),
-    -4px -4px 0 var(--cream),
-    4px -4px 0 var(--cream),
-    -4px 4px 0 var(--cream),
-    7px 0 0 var(--cream),
-    -7px 0 0 var(--cream);
+  text-shadow: 4px 4px 0 var(--cream);
 }
