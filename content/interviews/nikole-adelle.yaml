@@ -33,8 +33,10 @@ answers:
     type: text
     body: Easy...Mary Blair. I would want to create a Small World style puppet show with her in the style of the marionette stage performance featured in The Sound of Music...and sing with Julie Andrews.
   - q: 7
-    type: text
-    body: Morbidly, I think about this question too much. I often will think maybe lobster or crab legs, but it always goes back to my favorite food, the Cheeseburger.
+    type: menu
+    items:
+      - label: The Cheeseburger
+    footnote: Maybe lobster or crab legs, but it always goes back to my favorite food.
   - q: 8
     type: text
     body: My vintage Disney plush of Mickey, Minnie, Goofy, and Pooh from my first trip to Disneyland when I was 3 years old.

@@ -33,8 +33,10 @@ answers:
     type: text
     body: Hands down, Roger Deakins and Donald Miller. Talk about an incredible duo for a video campaign! It would be a project that would bring awareness and support to stopping the sex trafficking industry.
   - q: 7
-    type: text
-    body: The biggest mound of mozzarella sticks that money can buy. Next question.
+    type: menu
+    items:
+      - label: The biggest mound of mozzarella sticks that money can buy
+    footnote: Next question.
   - q: 8
     type: text
     body: Our Pelican with our camera bodies and lenses and our polaroids of being on set with our team... and a bottle of Blantons. Everything else insurance will cover.

@@ -35,8 +35,10 @@ answers:
     type: text
     body: From the industry it would probably be Huck Gee for his contributions and inspiration.
   - q: 7
-    type: text
-    body: All you can eat sushi which would be the death of me.
+    type: menu
+    items:
+      - label: All-you-can-eat sushi
+    footnote: Which would be the death of me.
   - q: 8
     type: text
     body: My grandfathers oil painting sitting above my work space.

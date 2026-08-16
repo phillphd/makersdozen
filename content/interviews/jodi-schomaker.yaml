@@ -37,10 +37,11 @@ answers:
     type: text
     body: Amy Sedaris. I would hit glue googly eyes everywhere or crochet anything for that woman.
   - q: 7
-    type: text
-    body: "They finally got me...\r
-
-      Sushi and donuts."
+    type: menu
+    items:
+      - label: Sushi
+      - label: Donuts
+    footnote: They finally got me…
   - q: 8
     type: text
     body: 1940’s Singer Featherweight sewing machine, decorative owl lamp I found on the side of the road

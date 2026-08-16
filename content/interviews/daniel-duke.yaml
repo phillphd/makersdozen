@@ -33,8 +33,10 @@ answers:
     type: text
     body: Right now I'd love to write a record with Julia Michaels. She's been a part of so many incredible songs in the last few years and it would be amazing to write something with her.
   - q: 7
-    type: text
-    body: The food wouldn't really matter but I would eat an inhuman amount of whatever it is. No consequences right?
+    type: menu
+    items:
+      - label: An inhuman amount of whatever it is
+    footnote: The food wouldn't really matter. No consequences, right?
   - q: 8
     type: text
     body: I'd have to choose between a bunch of guitars but I'd probably grab my old Seagull. It's about a quarter of the price of my other guitars and it's totally beat up but it's travelled the world with me and all those memories are wrapped up in the instrument. My mac is backed up to the cloud so I'd grab my Grandmother's old typewriter instead. It's the only other thing that I'd call irreplaceable.

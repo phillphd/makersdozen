@@ -33,8 +33,13 @@ answers:
     type: text
     body: A few years back I illustrated a short story about Hattie McDaniel. I would love to have some time with here to really write & draw a graphic novel about her life being the first black Academy Award winner who did it in a (to this day) racist system & society. Her award is actually lost at this moment, and that's a big part of it; however I think her being able to tell her own story of how hard life was for a successful Black woman would be well worth having out in the world.
   - q: 7
-    type: text
-    body: Oh man, it'll always be hot wings, and TX BBQ specifically made with post oak as the wood we're smoking with. And don't forget the jalapeño hot links. That's what I grew up on in College Station. I'll wash it down with a couple of those glass bottle Cokes from Mexico.
+    type: menu
+    items:
+      - label: Hot wings — it'll always be hot wings
+      - label: Texas BBQ, smoked over post oak
+      - label: Don't forget the jalapeño hot links
+      - label: A couple glass-bottle Cokes from Mexico
+    footnote: That's what I grew up on in College Station.
   - q: 8
     type: text
     body: Since I work on iPad Pro I'd nab that, and my original art from Claire Wendling. She is such a sweet person, and a huge influence. I gotta keep that. I also have a Jaime Hernandez original I'd try to nab at the same time too!

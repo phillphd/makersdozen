@@ -35,8 +35,10 @@ answers:
     type: text
     body: That’s a tough one! There are so many great artists that I would love to work with. It would be great to work with someone like Ben Barnes to see how his branding process and approach works or with a 3D artist like Tak Wong to learn more about 3D and animation.
   - q: 7
-    type: text
-    body: Well this sucks...I guess I’ll take a pork burrito from Cafe Rio
+    type: menu
+    items:
+      - label: Pork burrito from Cafe Rio
+    footnote: Well, this sucks… I guess.
   - q: 8
     type: text
     body: My Teenage Mutant Ninja Turtles toys 🐢

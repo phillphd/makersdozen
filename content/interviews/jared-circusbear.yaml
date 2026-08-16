@@ -35,10 +35,10 @@ answers:
   - q: 7
     type: menu
     items:
-      - label: Mushroom Bacon Cheeseburger
-      - label: Buffalo Wings
+      - label: Mushroom bacon cheeseburger
+      - label: Buffalo wings
       - label: Sushi
-      - label: a little fried Calamari
+      - label: A little fried calamari
   - q: 8
     type: text
     body: All my tools and supplies are fairly replaceable but I do have a lot of artwork that would need saving!

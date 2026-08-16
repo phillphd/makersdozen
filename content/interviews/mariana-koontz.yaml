@@ -35,8 +35,14 @@ answers:
     type: text
     body: Luke Flowers or Joey Chou. But not to work with them. (Hell no, that’s way too intimidating). Just to watch them work... in the least creepy way possible.
   - q: 7
-    type: text
-    body: Disneyland churro, Mickey waffles, breakfast tacos, dole whip, Mickey ice cream bar and then another churro.
+    type: menu
+    items:
+      - label: Disneyland churro
+      - label: Mickey waffles
+      - label: Breakfast tacos
+      - label: Dole Whip
+      - label: Mickey ice cream bar
+      - label: Another churro
   - q: 8
     type: text
     body: Sketchbook, iPad, art books and colored pencils in one swoop.

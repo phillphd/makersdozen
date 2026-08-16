@@ -38,8 +38,8 @@ answers:
     type: menu
     items:
       - label: Roasted sweet potatoes
-      - label: chicken enchiladas
-      - label: white rice (with furikake)
+      - label: Chicken enchiladas
+      - label: White rice (with furikake)
   - q: 8
     type: text
     body: Mickey Funko Pops, Posters

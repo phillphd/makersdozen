@@ -43,8 +43,11 @@ answers:
 
       I also wish I could have illustrated a poster for Princess Kaʻiulani. Doubt it would have changed anything, but I wish the last royal family of Hawai'i had a better PR campaign."
   - q: 7
-    type: text
-    body: Pint of Ben & Jerry's Peanut Butter World and Kirkland's All American Chocolate Cake (the whole thing, not of this single slice nonsense). I should die as I lived...
+    type: menu
+    items:
+      - label: A pint of Ben & Jerry's Peanut Butter World
+      - label: Kirkland's All American Chocolate Cake — the whole thing, none of this single-slice nonsense
+    footnote: I should die as I lived…
   - q: 8
     type: text
     body: Everything can burn. Other than myself, anything in there is replaceable.

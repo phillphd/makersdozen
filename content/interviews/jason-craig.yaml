@@ -35,8 +35,11 @@ answers:
     type: text
     body: Alexander Calder is my favorite kinetic artist. I have seen several of his mobiles and I am always amazed. He used to make these automated toy parades. I’d love to create something like that.
   - q: 7
-    type: text
-    body: Shake and bake porkchops. Cheap Macaroni out of the box and a stack of garlic toast as high as you can get it.
+    type: menu
+    items:
+      - label: Shake-and-bake pork chops
+      - label: Cheap macaroni out of the box
+      - label: A stack of garlic toast as high as you can get it
   - q: 8
     type: text
     body: Im a sentimental hoarder so this one is tough. I’d save my cribbage board.

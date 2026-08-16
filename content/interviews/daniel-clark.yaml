@@ -35,8 +35,11 @@ answers:
     style: headline
     quote: I want to make parade floats with Kevin and Jody
   - q: 7
-    type: text
-    body: McDonald’s Double cheeseburger no pickle no onions with fries and a large diet coke
+    type: menu
+    items:
+      - label: McDonald's double cheeseburger — no pickle, no onions
+      - label: Fries
+      - label: Large Diet Coke
   - q: 8
     type: text
     body: All our toys and ear hats haha

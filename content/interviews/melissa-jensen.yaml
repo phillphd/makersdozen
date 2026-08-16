@@ -33,8 +33,13 @@ answers:
     type: text
     body: So many! I would love to collaborate with Maria from Art Tool Kit on a custom watercolor palette or with James Luke Burke on a journaling project. Also Lindsey Stirling and Jake Parker.
   - q: 7
-    type: text
-    body: Baked mashed potatoes, zips french fries with ketchup and tarter, my mom's buttermilk fried chicken, and broiled carrots, zucchini, and potatoes. I LOVE potatoes.
+    type: menu
+    items:
+      - label: Baked mashed potatoes
+      - label: Zips french fries with ketchup and tartar
+      - label: Mom's buttermilk fried chicken
+      - label: Broiled carrots, zucchini, and potatoes
+    footnote: I LOVE potatoes.
   - q: 8
     type: text
     body: The cup I got from a Japanese garden in Portland and my computer for my wedding photos.

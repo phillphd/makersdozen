@@ -33,8 +33,12 @@ answers:
     type: text
     body: Oh I'd love to do an adventure book around the manga Delicious in Dungeon (it's a comic where adventurers need to eat the monsters they fight to survive their dungeon delving).
   - q: 7
-    type: text
-    body: Cheeseburger. Fries. Strawberry Milkshake. Donuts for dessert.
+    type: menu
+    items:
+      - label: Cheeseburger
+      - label: Fries
+      - label: Strawberry milkshake
+      - label: Donuts for dessert
   - q: 8
     type: text
     body: External hard drive with one hand and these little Keshi toys (think M.U.S.C.L.E. figures) of Samus from Metroid that I got from an artist named A.R.M. (look up "A.R.M. Minibits").

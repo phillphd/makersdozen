@@ -37,8 +37,9 @@ answers:
     style: headline
     quote: Leonardo da Vinci. We would make a wonderful new invention
   - q: 7
-    type: text
-    body: Pizza
+    type: menu
+    items:
+      - label: Pizza
   - q: 8
     type: text
     body: My coffee machine.

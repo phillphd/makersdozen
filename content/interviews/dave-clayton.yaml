@@ -33,8 +33,11 @@ answers:
     type: text
     body: Bizarrely, I am in the process of designing concepts for a series of items for a huge media company that made shows that I watched as a child. So to be able to be part of that right now is kind of a dream collaboration. I credit a lot of what I saw as a kid towards making me a designer so for that to go full circle is a real pinch me moment. Alternatively I would love to work on a concept for Field Notes with Bryan and the team at Coudal Partners.
   - q: 7
-    type: text
-    body: Easy, two lasagnes. And Cheesecake. Who cares if I’m greedy, I’m on death row!
+    type: menu
+    items:
+      - label: Lasagne ×2
+      - label: Cheesecake
+    footnote: Who cares if I'm greedy — I'm on death row!
   - q: 8
     type: text
     body: Ooh, probably my London Marathon medals. Devices can be replaced, books and music also. But I worked damn hard over a 10 year period to train for and complete 8 London Marathons and would grab those medals and run. And possibly a very rare Field Notes edition I own ;)

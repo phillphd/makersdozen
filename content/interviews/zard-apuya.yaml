@@ -33,8 +33,14 @@ answers:
     type: text
     body: I think it would have been really cool to collaborate with Anthony Bourdain. Not only was he a great chef but he also loved to travel the world and experience the local food scenes. An idea I would have loved to pitch to him would be to create pieces inspired by his favorite dish from EVERY country he has visited. That would be one tasty collection!
   - q: 7
-    type: text
-    body: First of all, I LOVE TO EAT! So if I had to choose a final meal, I know I have to go big! I would have to choose a kamayan dinner. What is that you ask? A kamayan dinner is a feast with a large amount Filipino food spread across banana leaves in a communal table. It includes seafood, grilled meats, veggies, and lots of rice. But wait, there's more. Kamayan means "by hand" in Tagalog so you are expected to eat without utensils alongside other guests. Since this is MY last meal, it'll all be for me!
+    type: menu
+    items:
+      - label: "A kamayan dinner: a Filipino feast spread across banana leaves"
+      - label: Seafood
+      - label: Grilled meats
+      - label: Veggies
+      - label: Lots of rice
+    footnote: Kamayan means 'by hand' — no utensils. And since this is MY last meal, it'll all be for me!
   - q: 8
     type: text
     body: I would want to first save my laptop and hard drive. My hard drive stores all the photos of pieces I've created since the beginning of my toy-making journey (and of course family photos). Then I’d grab my little black book that I use to list and keep track of the number of pieces I’ve made. At the time of this interview, I’ve made 2,093 custom toys so far. It’s pretty much like my history book.

@@ -33,8 +33,10 @@ answers:
     type: text
     body: I think it would have to be Dave McKean. He has always been such an inspiration to continue to think outside that box and not let the thing you are doing define you in such a way that you limit yourself.
   - q: 7
-    type: text
-    body: Today it would be Tom Kha Gai. Tomorrow it will probably be something else!
+    type: menu
+    items:
+      - label: Tom Kha Gai — today
+    footnote: Tomorrow it will probably be something else!
   - q: 8
     type: text
     body: Ok, in two hands I think I can fit my gauges, my box with most of the blocks I have carved and if it isn't on fire I would throw my inks into my computer bag. My computer is so old and decrepit I would let it burn! 🔥 😂

@@ -33,8 +33,14 @@ answers:
     type: text
     body: Jim Henson and Frank Oz. They had a concept for a movie called The Cheapest Muppet Movie Ever Made’. The concept was that Gonzo was given creative control of the movie and he blew the budget on the big opening scene, so they have to make the rest of the movie on a shoestring. I would have loved to work with them on key art for that.
   - q: 7
-    type: text
-    body: Oysters, Filet Mignon, mash potatoes, creamed spinach, thick cut bacon and an Omar Bradley (cocktail) from Keens Chophouse, NY.
+    type: menu
+    items:
+      - label: Oysters
+      - label: Filet mignon
+      - label: Mashed potatoes
+      - label: Creamed spinach
+      - label: Thick-cut bacon
+      - label: An Omar Bradley from Keens Chophouse, NY
   - q: 8
     type: text
     body: The handwritten thank you note I received from JJ Abrams, and I’ll take a second to backup all my Photoshop settings

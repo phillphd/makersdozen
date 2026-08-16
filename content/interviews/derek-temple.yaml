@@ -57,8 +57,14 @@ answers:
     type: text
     body: I would have to choose artist, Mike Mitchell. We could draw stick figures...I wouldn’t care what it was that we collaborated on! He has such a wide range of talent with his amazingly detailed portraits to his simple, cute and bold illustrations. I enjoy all his work.
   - q: 7
-    type: text
-    body: A buttery Pecan waffle with syrup, five strips of bacon, 2 eggs over easy, 6oz sirloin (med rare), a box of Little Debbie brownies, and a white Russian to wash it down.
+    type: menu
+    items:
+      - label: Buttery pecan waffle with syrup
+      - label: Five strips of bacon
+      - label: Two eggs over easy
+      - label: 6 oz sirloin, medium rare
+      - label: A box of Little Debbie brownies
+      - label: A White Russian to wash it down
   - q: 8
     type: text
     body: My sketchbooks, my laptop, an altoids tin full of memorable items, and an algae tuft (in a jar) named Gene.

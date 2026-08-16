@@ -33,8 +33,10 @@ answers:
     type: text
     body: Oh man there are so many people who inspire me and I admire. I think it would be fun to work with Mary Blair and make something fun and colorful with her. Just see what we create and hear all her stories.
   - q: 7
-    type: text
-    body: Korean BBQ. It’s my favorite meal on earth for any special occasions I have. I’m lucky to have a great spot in my town.
+    type: menu
+    items:
+      - label: Korean BBQ
+    footnote: My favorite meal on earth for special occasions — lucky to have a great spot in town.
   - q: 8
     type: text
     body: My laptop with art files and my iPad. I can always replace my supplies and create new art. Would suck of course. Care more about my family and pets.

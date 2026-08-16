@@ -33,8 +33,10 @@ answers:
     type: text
     body: Gorgo, Spartan Queen. We know so little about her, but the female Spartans were literate, fierce warriors in an age when women were not allowed to do anything. I’d love to read what she wrote or do a video interview with her. She was married to Leonidas of the 300 Spartans and seemed to play a pivotal role that has been lost in historic record.
   - q: 7
-    type: text
-    body: I don’t care. Food is the thing to make the hunger pains go away.
+    type: menu
+    items:
+      - label: Food
+    footnote: I don't care — food is the thing to make the hunger pains go away.
   - q: 8
     type: text
     body: I’d grab as much of the original comic art in my walls as I could

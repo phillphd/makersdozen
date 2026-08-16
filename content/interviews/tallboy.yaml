@@ -35,8 +35,16 @@ answers:
     type: text
     body: I feel really lucky to have collaborated with my bud Sketchy Tank for his brand Lurking Class and also Santa Cruz Skateboards. Those have both been super rewarding. But if I had to choose a dream collab it would be really cool to work on set design for King Diamond or Iron Maiden. They have killer stage sets with awesome visuals.
   - q: 7
-    type: text
-    body: A half dozen North Atlantic raw oysters, Carne asada fries San Diego style, a Chicago style hot dog, a pickled egg, a couple Jell-O shots, a Schlitz Tallboy, and a Vermont maple creemie soft serve. Those farts should take out the executioner with me!
+    type: menu
+    items:
+      - label: A half dozen North Atlantic raw oysters
+      - label: Carne asada fries, San Diego style
+      - label: A Chicago-style hot dog
+      - label: A pickled egg
+      - label: A couple Jell-O shots
+      - label: A Schlitz Tallboy
+      - label: Vermont maple creemie soft serve
+    footnote: Those farts should take out the executioner with me!
   - q: 8
     type: text
     body: The original art on paper and my skateboard stash!

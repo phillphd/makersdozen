@@ -35,8 +35,10 @@ answers:
     type: text
     body: I think it’d be fun to collaborate with Musketon. A great illustrator that can put out some pretty powerful illustrations at times.
   - q: 7
-    type: text
-    body: Cheeseburger and fries.
+    type: menu
+    items:
+      - label: Cheeseburger
+      - label: Fries
   - q: 8
     type: text
     body: Laptop and iPad! Everything else can burn.

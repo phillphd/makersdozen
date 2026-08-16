@@ -39,8 +39,10 @@ answers:
     style: headline
     quote: I’d love to work with the band Queens of the Stone Age
   - q: 7
-    type: text
-    body: Wow. That’s dark. Hmmm. You know those Brazilian steak houses where you turn your table card to green for more meat and turn it over to red to stop? I’d just see how long they’d let me keep it on green.
+    type: menu
+    items:
+      - label: Brazilian steakhouse — table card on green
+    footnote: I'd just see how long they'd let me keep it on green.
   - q: 8
     type: text
     body: My musical instruments, maybe some vinyl, my Jaws Mondo print.

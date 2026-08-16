@@ -33,8 +33,9 @@ answers:
     type: text
     body: I have four brilliant kids at home — at least Katie and I think so! Someday, when they are adults, I’d love to collaborate with them as equals. I want work on something they’re passionate about and contribute everything I’ve learned, but not be in charge. That would be a maker parent’s dream.
   - q: 7
-    type: text
-    body: ...
+    type: menu
+    items:
+      - label: …
   - q: 8
     type: text
     body: My MacBook Pro and an art of Snow White book signed by several of Disney’s nine old men.

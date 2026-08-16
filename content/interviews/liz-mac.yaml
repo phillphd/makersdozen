@@ -35,8 +35,12 @@ answers:
     type: text
     body: Good GRAVY. This is silly but it would absolutely be David Bowie. I would obviously have loved to do an album cover illustration for him, but, barring that, I just think it would be fun to work on a giant painting together. The man did everything!
   - q: 7
-    type: text
-    body: There’s a place nearby me that does the best chicken parm on earth. So def that. With an entire loaf of garlic bread (extra extra EXTRA garlic). A Caesar salad. And a bottle of red wine. Heck make it two bottles.
+    type: menu
+    items:
+      - label: The best chicken parm on earth, from the place nearby
+      - label: An entire loaf of garlic bread — extra extra EXTRA garlic
+      - label: A Caesar salad
+      - label: A bottle of red wine — heck, make it two
   - q: 8
     type: text
     body: My iPad!

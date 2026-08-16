@@ -35,8 +35,11 @@ answers:
     style: headline
     quote: Can't think of anyone
   - q: 7
-    type: text
-    body: Taco bell so i can shit myself when they electrocute me on the chair they'll have to clean my mess. Oh and a baja blast.
+    type: menu
+    items:
+      - label: Taco Bell
+      - label: Oh, and a Baja Blast
+    footnote: So I can shit myself when they electrocute me — they'll have to clean my mess.
   - q: 8
     type: text
     body: My sketchbooks

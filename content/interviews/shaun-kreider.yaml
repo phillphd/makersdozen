@@ -41,8 +41,14 @@ answers:
     type: text
     body: I'd work with Dan Scanlon or Pete Doctor or Lee Unkrich on a Pixar film, designing characters and worlds and help a bit with the story.
   - q: 7
-    type: text
-    body: Two Friendly's grilled cheese sandwiches, a side of fries from the Springfield diner, a side of curly fries, and a 6-piece chicken McNuggets with a brownie brookie cookie sundae thing from the place in Universal City Walk Orlando...I forget what it's called. Dessert Emporium or something?
+    type: menu
+    items:
+      - label: Two Friendly's grilled cheese sandwiches
+      - label: Fries from the Springfield diner
+      - label: A side of curly fries
+      - label: 6-piece Chicken McNuggets
+      - label: Brownie-brookie cookie sundae from Universal CityWalk Orlando
+    footnote: I forget what it's called. Dessert Emporium or something?
   - q: 8
     type: text
     body: My cheese grater that my best man got me for my wedding (Inside joke, watch SportsNight for reference), and my Hipster Mickey vinyl? THIS QUESTION IS SO HARD!!

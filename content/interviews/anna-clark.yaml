@@ -35,8 +35,9 @@ answers:
     type: text
     body: I would love to watch Mary Blair work. I would probably just hand her paintbrushes or something.
   - q: 7
-    type: text
-    body: My aunt’s coconut cream pie.
+    type: menu
+    items:
+      - label: My aunt's coconut cream pie
   - q: 8
     type: text
     body: Boring answer but probably my hard drive.

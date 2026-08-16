@@ -35,8 +35,12 @@ answers:
     type: text
     body: I don't think there's any particular person that I would want to work with, but do licensed properties count? If that's the case, I would always love to do more work with Ghostbusters (It's already happened once).
   - q: 7
-    type: text
-    body: That's an easy one! Steak N Shake - Frisco Melt - Fries - Cup of Chili.
+    type: menu
+    items:
+      - label: Steak 'n Shake Frisco Melt
+      - label: Fries
+      - label: Cup of chili
+    footnote: That's an easy one!
   - q: 8
     type: text
     body: My external hard drive and my Proton Pack.

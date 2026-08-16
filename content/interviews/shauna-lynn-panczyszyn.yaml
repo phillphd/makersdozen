@@ -35,8 +35,9 @@ answers:
     type: text
     body: Mary Blair, something for Disney hands down. Maybe a mural on a Disney property.
   - q: 7
-    type: text
-    body: Sushi. A lot of it.
+    type: menu
+    items:
+      - label: Sushi — a lot of it
   - q: 8
     type: text
     body: "I've had this happen! Though my studio wasn't on fire thankfully, my apartment building was smoking and we didn't know if there was a fire. I grabbed in order: dog, phone, keys, shoes. Forgot purse, but I'll remember if there's a next time. All of my work is on Dropbox so it's safe. Most things I can replace, albeit expensively, but there is one book in particular I would have to grab: My 1920's vintage copy of Studio Welo Lettering Handbook. Other than that, I'd try to grab a few other vintage books I have. I'd also grab my ice skates because those cost more than my life."

@@ -33,8 +33,12 @@ answers:
     type: text
     body: The ultimate Mrs. Mary Blair! I would love to just be her shadow and witness how she put her whimsical stamp on the early days of Disneyland.
   - q: 7
-    type: text
-    body: I’m getting hungry just thinking about this question! Medium rare steak, mashed potatoes, oh! and don’t forget a Mickey Pretzel with extra cheese, please!
+    type: menu
+    items:
+      - label: Medium-rare steak
+      - label: Mashed potatoes
+      - label: Oh! A Mickey pretzel with extra cheese, please!
+    footnote: I'm getting hungry just thinking about this question!
   - q: 8
     type: text
     body: iPad/Apple Pencil and hopefully a charger

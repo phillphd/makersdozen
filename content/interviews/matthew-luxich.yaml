@@ -33,8 +33,11 @@ answers:
     type: text
     body: I always wanted to do a children's book. A friend came to me awhile ago with an idea to do a visual version of Jerry Lewis's version of "The Announcer's Test". The more we talked about it the more of an insane undertaking it would visually become and we scrapped the idea. It would have been cool to get Jerry's blessing and tie it the Muscular Dystrophy Association so the proceeds would have gone to a good cause.
   - q: 7
-    type: text
-    body: Pizza, light sauce, extra cheese. 6 pack of Yard's Pale Ale. I'm simple.
+    type: menu
+    items:
+      - label: Pizza — light sauce, extra cheese
+      - label: Six-pack of Yards Pale Ale
+    footnote: I'm simple.
   - q: 8
     type: text
     body: Kenner 1979 Alien Doll, 1977 Godzilla Shogun Warrior, worn out Polaroid of my wife in a bathing suit tailed to my bulletin board.

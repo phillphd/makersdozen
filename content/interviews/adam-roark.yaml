@@ -35,8 +35,9 @@ answers:
     type: text
     body: C.S. Lewis. Illustrate one of His books or make a video game together.
   - q: 7
-    type: text
-    body: Beef stroganoff
+    type: menu
+    items:
+      - label: Beef stroganoff
   - q: 8
     type: text
     body: Messenger bag with laptops and hard drives. Legal documents.

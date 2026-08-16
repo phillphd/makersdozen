@@ -33,8 +33,9 @@ answers:
     type: text
     body: Ernie Barnes. I'd love to work on a wall-sized painting with him.
   - q: 7
-    type: text
-    body: A tub full of macaroni and cheese.
+    type: menu
+    items:
+      - label: A tub full of macaroni and cheese
   - q: 8
     type: text
     body: My wacom, and my stack of sketchbooks. I can replace the tools, but I cherish my work.

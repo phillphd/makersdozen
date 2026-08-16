@@ -33,8 +33,10 @@ answers:
     type: text
     body: I love Takashi Muarakami and I doubt I'll ever get to collaborate but it would be cute to get together and create a children's book featuring Kiki and Kaikai.
   - q: 7
-    type: text
-    body: Woah, that's dire. Hmmm tonkotsu ramen from tatsuya
+    type: menu
+    items:
+      - label: Tonkotsu ramen from Tatsuya
+    footnote: Woah, that's dire. Hmmm.
   - q: 8
     type: text
     body: Oh no! This is hard! Probably my signed James Jean poster but I would also want to save all my anime figurines ;_;

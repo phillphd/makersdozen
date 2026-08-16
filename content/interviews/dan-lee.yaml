@@ -33,8 +33,10 @@ answers:
     type: text
     body: Slightly corny answer coming through, but...Norman Rockwell or N.C. Wyeth. I'd want to collab on some dope, super-narrative, hybrid illustration-lettering movie posters, for Oscar nominees or something.
   - q: 7
-    type: text
-    body: Yikes. One last prime ribeye before I get my just des(s)erts, I suppose.
+    type: menu
+    items:
+      - label: One last prime ribeye
+    footnote: Before I get my just des(s)erts, I suppose. Yikes.
   - q: 8
     type: text
     body: Some art I've bought or otherwise gotten from other art friends. I'll get new equipment via insurance or something.

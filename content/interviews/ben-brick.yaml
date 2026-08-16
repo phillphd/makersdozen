@@ -33,8 +33,10 @@ answers:
     type: text
     body: Ray Bradbury and I would make a really spooky coming of age novel, about a gang of kids solving some Halloween mystery somewhere in a small midwestern town, in a small midwestern state.
   - q: 7
-    type: text
-    body: Cheese buttons, if you haven’t had them, they are all the rage in North Dakota
+    type: menu
+    items:
+      - label: Cheese buttons
+    footnote: If you haven't had them, they are all the rage in North Dakota.
   - q: 8
     type: text
     body: My art prints. Most of them are discontinued and bring me joy and encouragement. I’d have a hard time replacing them.

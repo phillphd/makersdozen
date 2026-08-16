@@ -35,8 +35,11 @@ answers:
     type: text
     body: I want to work with Charles and Ray Eames on a space. Or even just a chair.
   - q: 7
-    type: text
-    body: Probably the soup wontons from XLB and donuts from Pips and a tall cold beer.
+    type: menu
+    items:
+      - label: Soup wontons from XLB
+      - label: Donuts from Pips
+      - label: A tall cold beer
   - q: 8
     type: text
     body: My computer, my headphones, and probably my old sketchbooks.

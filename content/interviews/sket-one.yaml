@@ -37,10 +37,10 @@ answers:
   - q: 7
     type: menu
     items:
-      - label: Surf n turf - Steak
+      - label: "Surf 'n' turf: steak"
       - label: Lobster
-      - label: baked potato
-      - label: just really over indulge
+      - label: Baked potato
+    footnote: Just really overindulge.
   - q: 8
     type: text
     body: My 2 vintage BMX and my hand painted Neil Blender skate deck

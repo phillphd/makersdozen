@@ -35,8 +35,14 @@ answers:
     type: text
     body: Very hard to pin it down to one specific person, but I always say a dream project would be to work on official movie merchandise. Whether it be Mondo, or specific movie studios like A24.
   - q: 7
-    type: text
-    body: Let’s start with a bag of Chester’s Hot fries as an appetizer. Then I’ll have a pepperoni pizza from Mountain Mike’s with a butter beer from Universal Studios to wash it down. Then, let’s end off with a plate of freshly baked peanut butter chocolate chip cookies with a glass of almond milk as dessert. Most of these foods make me feel sick for hours after eating them, so let’s go out with a bang.
+    type: menu
+    items:
+      - label: A bag of Chester's Hot Fries, as an appetizer
+      - label: Pepperoni pizza from Mountain Mike's
+      - label: A butterbeer from Universal Studios to wash it down
+      - label: Freshly baked peanut butter chocolate chip cookies
+      - label: A glass of almond milk, as dessert
+    footnote: Most of these make me feel sick for hours after eating them — let's go out with a bang.
   - q: 8
     type: text
     body: I’d snatch my 24x36 Fellowship of the Ring art print by Dan Mumford off the wall, my glass case containing all my favorite and rare enamel pins and I’d try to shove my ET plush underneath my arm as well.

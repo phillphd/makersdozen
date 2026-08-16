@@ -35,8 +35,9 @@ answers:
     type: text
     body: I really would love to brand an independently owned cafe or burger shop.
   - q: 7
-    type: text
-    body: Nachos with the works.
+    type: menu
+    items:
+      - label: Nachos with the works
   - q: 8
     type: text
     body: My external hard drives.

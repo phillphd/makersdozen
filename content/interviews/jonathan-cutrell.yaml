@@ -35,8 +35,10 @@ answers:
     type: text
     body: I would probably want to just watch Von Neumann. Or I could totally get on board with writing a book with Shankar Vedantam, host of Hidden Brain.
   - q: 7
-    type: text
-    body: If my wife is alive, I would have Indian with her. If she's not, I would probably have Indian without her.
+    type: menu
+    items:
+      - label: Indian food
+    footnote: If my wife is alive, with her. If she's not, without her.
   - q: 8
     type: text
     body: My Martin acoustic first. My Fender Tele second. My Gretsch third. My SM7b next.

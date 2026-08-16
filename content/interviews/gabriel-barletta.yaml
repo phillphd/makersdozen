@@ -33,8 +33,10 @@ answers:
     type: text
     body: I would love to work with Hayao Miyazaki. His seemingly limitless potential for storytelling and craftmanship blows my mind. I'd work on anything he comes up with.
   - q: 7
-    type: text
-    body: A pepperoni pizza from Metro Pizza in Las Vegas with a slice of my mother-in-law's cherry cheesecake.
+    type: menu
+    items:
+      - label: Pepperoni pizza from Metro Pizza, Las Vegas
+      - label: A slice of my mother-in-law's cherry cheesecake
   - q: 8
     type: text
     body: I'd definitely grab the old family photos that haven't been digitally archived. Everything else can be replaced.

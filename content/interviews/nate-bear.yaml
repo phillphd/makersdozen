@@ -35,8 +35,10 @@ answers:
     type: text
     body: Holographic David Bowie. Just imagine the stagecraft we could achieve when we're not bound by the 4th dimension.
   - q: 7
-    type: text
-    body: Whatever takes longest to prepare. Hand the guard a a cherry seed and say, I will have a cherry pie made from the fruit of this tree.
+    type: menu
+    items:
+      - label: A cherry pie made from the fruit of this tree
+    footnote: Whatever takes longest to prepare — here, guard, take this cherry seed.
   - q: 8
     type: text
     body: I would probably grab the portfolio full of analog drawings my wife and i had made in school. Everything else is already on the cloud. I'll let insurance cover a new iPad and laptop.

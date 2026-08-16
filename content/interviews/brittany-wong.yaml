@@ -33,8 +33,10 @@ answers:
     type: text
     body: I’d partner with Tim Gunn to create a fashion collection of colorful basics that demonstrates the idea of color as a neutral.
   - q: 7
-    type: text
-    body: A double double with grilled onions and extra cheese, and cheesecake for dessert.
+    type: menu
+    items:
+      - label: Double-Double with grilled onions and extra cheese
+      - label: Cheesecake for dessert
   - q: 8
     type: text
     body: My external hard drive, and a box of old photos.

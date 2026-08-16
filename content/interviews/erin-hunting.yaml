@@ -33,8 +33,10 @@ answers:
     type: text
     body: Gosh that’s a hard one! There are so many artists and creators out there I admire, but I would love to hang out with Chuck Jones for a day. Not sure what we would collaborate on exactly but l would love to pick his brains and see him work up close and personal.
   - q: 7
-    type: text
-    body: Hot chips/fries with ketchup. I’m a simple gal!
+    type: menu
+    items:
+      - label: Hot chips/fries with ketchup
+    footnote: I'm a simple gal!
   - q: 8
     type: text
     body: My Garfield phone and Copic Markers.

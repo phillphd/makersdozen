@@ -33,8 +33,12 @@ answers:
     type: text
     body: Easy. Japanese designer, Yohji Yamamoto. I don’t care what we would on together. I’ll take whatever time I can get with the man. I absolutely love and admire his avant garde aesthetic. Let’s do some work Yohji! That’s my creative heaven.
   - q: 7
-    type: text
-    body: My moms, green chile chicken tamales with an ice cold Mexican Coke and a slice of her famous tres leches cake for dessert. That’s it’s. That’s the meal. I can die a happy gal.
+    type: menu
+    items:
+      - label: Mom's green chile chicken tamales
+      - label: An ice-cold Mexican Coke
+      - label: Her famous tres leches cake, for dessert
+    footnote: That's it. That's the meal. I can die a happy gal.
   - q: 8
     type: text
     body: Two hands eh? I’d immediately scramble for my “Surprise party at memory pond” Carl Barks OG and my grand parents wedding day photo. They’re my biggest heroes.

@@ -45,28 +45,13 @@ answers:
 
       What would we work on together.... hmm... ANYTHING! toys! posters! pitching cartoon ideas! breakfast cereals!"
   - q: 7
-    type: text
-    body: "Starter:\r
-
-      A solid bowl of ramen.\r
-
-      \r
-
-      Main:\r
-
-      Tacos from reputable taco place with a side of NYC style pizza.\r
-
-      \r
-
-      Dessert:\r
-
-      Dole whip or any sort of fruity based frozen yogurt treat.\r
-
-      \r
-
-      Drink:\r
-
-      A nice beer? Something not too hoppy (It won't mix with anything above well)."
+    type: menu
+    items:
+      - label: "Starter: a solid bowl of ramen"
+      - label: "Main: tacos from a reputable taco place"
+      - label: Side of NYC-style pizza
+      - label: "Dessert: Dole Whip or a fruity fro-yo treat"
+      - label: A nice beer — something not too hoppy
   - q: 8
     type: text
     body: It's 2020 dammit! Most things are saved in the cloud\, watch that sucker burn! ... If I were to grab something, My wooden banana board made from an old water ski and roller skate trucks. It was made for me by a friend and I rode it everywhere, now it sit one my bookshelf as a reminder of a simpler time. Everything else could be replaced or purchased again.

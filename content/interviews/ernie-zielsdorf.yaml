@@ -33,8 +33,16 @@ answers:
     type: text
     body: This is a funny one because the things that I always think would be fun are working with local places that I enjoy, like a small coffee or ice cream shop, which is probably totally doable if I just threw it out there to some of those places. Haha. So if I’m dreaming bigger, I think it would be fun to do some merch with Zac Brown Band.
   - q: 7
-    type: text
-    body: Honestly pretty much anything BBQ. Some big spread with ribs, brisket, pulled pork, creamed corn, mac & cheese, corn bread, sweet tea…that would be perfect.
+    type: menu
+    items:
+      - label: Ribs
+      - label: Brisket
+      - label: Pulled pork
+      - label: Creamed corn
+      - label: Mac & cheese
+      - label: Cornbread
+      - label: Sweet tea
+    footnote: Honestly, pretty much any big BBQ spread would be perfect.
   - q: 8
     type: text
     body: So I have a couple of shoe boxes with things I’ve collected over the years and I’d probably go for those. One’s got any card or note my wife has ever given me, one’s just packed full of stickers, one has my Inch X Inch button collection, one has a bunch of old hang tags I’ve collected from different articles of clothing and whatnot. But they’re all just stacked together, so I think I’d go for those.

@@ -37,8 +37,9 @@ answers:
     style: headline
     quote: Monet. Phew, imagine, ha. Really fucking inspiring murals
   - q: 7
-    type: text
-    body: Pizza.
+    type: menu
+    items:
+      - label: Pizza.
   - q: 8
     type: text
     body: Nothing, I would just start it over again.

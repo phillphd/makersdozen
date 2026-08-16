@@ -33,8 +33,10 @@ answers:
     type: text
     body: There are so many choices! I honestly would love to collaborate with Gabby Ramirez to create a story about her space babes!
   - q: 7
-    type: text
-    body: Hayashi rice made by Nami because her recipes are amazing!
+    type: menu
+    items:
+      - label: Hayashi rice made by Nami
+    footnote: Because her recipes are amazing!
   - q: 8
     type: text
     body: I’d save as much of my limited edition Destiny 2 items as I could.

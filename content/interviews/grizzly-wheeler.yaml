@@ -33,8 +33,10 @@ answers:
     type: text
     body: I would hangout with Mitch Hedburg for the day at Cracker Barrel playing checkers and people watching, while enjoying unlimited refills of sweet tea to keep us from choking on the cornbread muffins. That's probably not much of a collaboration, but I have to pinch myself every morning anyways because of all the people we've worked with on projects, so hopefully that response is better than an answer from Sean Connery on Jeopardy?
   - q: 7
-    type: text
-    body: Buttered popcorn Jelly Belly's bedazzled all over two Krispy Kreme doughnuts with a Five Guys cheeseburger in the middle.
+    type: menu
+    items:
+      - label: Two Krispy Kreme doughnuts, bedazzled all over with buttered-popcorn Jelly Bellys
+      - label: A Five Guys cheeseburger in the middle
   - q: 8
     type: text
     body: The hidden can with all the cash in it for my gastric bypass surgery I have to get after I beat Joey Chestnut on July 4th in 5 years.

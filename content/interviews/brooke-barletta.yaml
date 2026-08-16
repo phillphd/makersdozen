@@ -37,8 +37,12 @@ answers:
     style: headline
     quote: J. R. R. Tolkien! Hmm how about a theme park!
   - q: 7
-    type: text
-    body: I’ll have a steak and shrimp California burrito, fish taco, and lobster with mashed potatoes. Don’t forget the Coca-Cola.
+    type: menu
+    items:
+      - label: Steak and shrimp California burrito
+      - label: Fish taco
+      - label: Lobster with mashed potatoes
+      - label: Don't forget the Coca-Cola
   - q: 8
     type: text
     body: Old photographs from my parents and grandparents, legal documents, and the hard drives.

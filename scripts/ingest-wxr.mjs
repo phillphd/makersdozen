@@ -10,7 +10,9 @@
  * - content/import-report.md lists every guess that needs a human pass
  *   (disciplines, bio stubs, Instagram-guessed links, menu parses).
  *
- * Reruns are cheap: images already on disk are not re-downloaded.
+ * Reruns are cheap: images already on disk are not re-downloaded, and
+ * existing YAML files are NOT overwritten (they may carry hand edits) —
+ * pass --force to regenerate them anyway.
  */
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
@@ -263,10 +265,12 @@ for (let idx = 0; idx < parsed.length; idx++) {
     answers,
   };
 
-  writeFileSync(
-    path.join(CONTENT_DIR, `${slug}.yaml`),
-    YAML.stringify(interview, { lineWidth: 0 })
-  );
+  const yamlPath = path.join(CONTENT_DIR, `${slug}.yaml`);
+  if (existsSync(yamlPath) && !process.argv.includes("--force")) {
+    process.stdout.write(`vol ${String(volume).padStart(2)} ${slug} — exists, skipped (use --force)\n`);
+    continue;
+  }
+  writeFileSync(yamlPath, YAML.stringify(interview, { lineWidth: 0 }));
   written++;
   report.push({ volume, name, slug, discipline, score, bio, flags });
   process.stdout.write(`vol ${String(volume).padStart(2)} ${slug} ✓${flags.length ? ` (${flags.length} flags)` : ""}\n`);

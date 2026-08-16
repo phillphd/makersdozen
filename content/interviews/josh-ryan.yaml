@@ -35,8 +35,10 @@ answers:
     type: text
     body: I don’t collaborate much with other artists. I overthink when I do that so I don’t have any real dream collaborators. I do enjoy collaborating with the amazing Hancock brothers because they have a very free form and encouraging style that cuts through that overthinking.
   - q: 7
-    type: text
-    body: Bottomless shrimp. I stay alive forever and get to enjoy one of my favorite foods!
+    type: menu
+    items:
+      - label: Bottomless shrimp
+    footnote: I stay alive forever and get to enjoy one of my favorite foods!
   - q: 8
     type: text
     body: My Oh Hello Show autographed can of tuna and business documents
