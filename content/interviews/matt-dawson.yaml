@@ -1,0 +1,68 @@
+name: Matt Dawson
+slug: matt-dawson
+volume: 51
+date: 2020-09-30
+discipline: Music
+accent: gold
+bio: Matt Dawson aka StayGrayPonyboy
+portrait: /images/matt-dawson.webp
+gallery:
+  - src: /images/matt-dawson-work-1.webp
+    caption: Work by Matt
+    ratio: 500/500
+  - src: /images/matt-dawson-work-2.webp
+    caption: Work by Matt
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Matt Dawson aka StayGrayPonyboy
+  - q: 2
+    type: text
+    body: I’ve been “creative” my entire life. Never knew I could make a career out of it until I was almost done with a different degree in college. I was like “hold up... I can do that for a living?!”. Haven’t looked back since.
+  - q: 3
+    type: text
+    body: Adopt better working habits NOW. Tough to change em once you’ve been at it for 15 years. Oh, and get more sleep. You look tired.
+  - q: 4
+    type: text
+    body: I “made” a conference called Crop that has been an infinitely exhausting yet equally rewarding experience. A true labor of love. We didn’t get to do it this year, but I miss it & all of our people everyday.
+  - q: 5
+    type: text
+    body: "Personally, I’m looking to get more into design education.\r
+
+      \r
+
+      For the industry itself? Hopefully more innovation and less imitation. I’d like to see us push ourselves as designers, creatives, makers."
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: I’d love to work with the band Queens of the Stone Age
+  - q: 7
+    type: text
+    body: Wow. That’s dark. Hmmm. You know those Brazilian steak houses where you turn your table card to green for more meat and turn it over to red to stop? I’d just see how long they’d let me keep it on green.
+  - q: 8
+    type: text
+    body: My musical instruments, maybe some vinyl, my Jaws Mondo print.
+  - q: 9
+    type: text
+    body: Opening drum fill for Smells Like Teen Spirit by Nirvana. After that, I can skip the rest of the song. Not that the song is bad, but more so that the drum fill is that good.
+  - q: 10
+    type: lightning
+    style: block
+    body: Bears eat beets.
+  - q: 11
+    type: lightning
+    style: script
+    body: Theme park critic.
+  - q: 12
+    type: text
+    body: Be yourself. You might meet some of your digital friends in real life one day. Post the kind of work you want to be doing. And for the love of God, ease up on the triptych posts.
+  - q: 13
+    type: social
+    links:
+      - label: staygrayponyboy.com
+        url: https://www.staygrayponyboy.com/
+      - label: "@staygrayponyboy"
+        url: https://instagram.com/staygrayponyboy
+    note: Instagram @staygrayponyboy

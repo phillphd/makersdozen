@@ -1,0 +1,60 @@
+name: Ben Brick
+slug: ben-brick
+volume: 1
+date: 2020-07-22
+discipline: Illustration
+accent: purple
+bio: One Christmas I was gifted some old Boys Life magazines from the 1950s and I fell in love.
+portrait: /images/ben-brick.webp
+gallery:
+  - src: /images/ben-brick-work-1.webp
+    caption: Work by Ben
+    ratio: 824/600
+  - src: /images/ben-brick-work-2.webp
+    caption: Work by Ben
+    ratio: 600/600
+answers:
+  - q: 1
+    type: text
+    body: Ben Brick
+  - q: 2
+    type: text
+    body: One Christmas I was gifted some old Boys Life magazines from the 1950s and I fell in love. I spent the rest of the night looking through the brittle pages. What I loved most about them was the imagery and design. instead of photos the zine featured really nice illustrations and that was really the first time I felt any sort of clarity with my career. I wanted to do that.
+  - q: 3
+    type: text
+    body: Do something every day for two years, it doesn’t have to be the right thing, it just has to be something your interested in. It will either be right or wrong and even if it’s wrong, you will have a skill to help you with the next thing.
+  - q: 4
+    type: text
+    body: My favorite thing I’ve ever completed was a series of Halloween stories I did for Inktober projects. They aren’t anything especially good, but I was trying to reproduce the feelings I felt as a kid on Halloween. Now when I see them I get slapped in the face with Halloween nostalgia.
+  - q: 5
+    type: text
+    body: The illustration industry may have an important role to play for virtual room design (think Ready Player One). Schools and workplaces could be using well designed virtual spaces during outbreaks such as Covid if the technology was there. I would love to do this for an elementary school some day... When it’s a thing.
+  - q: 6
+    type: text
+    body: Ray Bradbury and I would make a really spooky coming of age novel, about a gang of kids solving some Halloween mystery somewhere in a small midwestern town, in a small midwestern state.
+  - q: 7
+    type: text
+    body: Cheese buttons, if you haven’t had them, they are all the rage in North Dakota
+  - q: 8
+    type: text
+    body: My art prints. Most of them are discontinued and bring me joy and encouragement. I’d have a hard time replacing them.
+  - q: 9
+    type: text
+    body: I have seen madmen through 3 times and one with commentary. I can’t get enough of the show. I have loved a lot of shows before and since bit madmen is a personal fav.
+  - q: 10
+    type: text
+    body: North Dakota has two different small towns claiming to be the center of the continent, but nobody knows for sure which one is correct.
+  - q: 11
+    type: text
+    body: Private investigator. I have wanted to start a small PI business on the side for the last year now. Is it legal or do you need some kind of training. Dm me with any details. I’m 80 percent serious about this.
+  - q: 12
+    type: text
+    body: Social media is like an amp for word of mouth marketing. You can connect with like minded people and it is our biggest advantage over previous generations... living in a rural state it’s a necessity but I feel like I waist a lot of time on there.
+  - q: 13
+    type: social
+    links:
+      - label: benbrick.net
+        url: https://www.benbrick.net/
+      - label: "@brickillustration"
+        url: https://instagram.com/brickillustration
+    note: "@brickillustration"

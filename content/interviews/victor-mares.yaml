@@ -1,0 +1,63 @@
+name: Victor Mares
+slug: victor-mares
+volume: 9
+date: 2020-08-03
+discipline: Video
+accent: purple
+bio: Vic / Ursa Major Supply
+portrait: /images/victor-mares.webp
+gallery:
+  - src: /images/victor-mares-work-1.webp
+    caption: Work by Victor
+    ratio: 500/500
+  - src: /images/victor-mares-work-2.webp
+    caption: Work by Victor
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Vic / Ursa Major Supply
+  - q: 2
+    type: text
+    body: The drive to create things. There was this rush of designing something and having it made into stickers/art prints and I just kept at it!
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Learn illustrator. Seriously, just do it.
+  - q: 4
+    type: text
+    body: My favorite thing I’ve ever made is probably the sliding Sméagol enamel pin. It was just an idea I had sketched onto a sticky note and kept in my wallet until I finally made design and got it made into a pin almost a year later.
+  - q: 5
+    type: text
+    body: I really want to establish Ursa Major Supply as a brand that has apparel, patches and other accessories and offer more than just pins. Pins do very well for us and I don’t see the pin game going away anytime soon at all, but it is nice to be able to offer more than just pins.
+  - q: 6
+    type: text
+    body: Very hard to pin it down to one specific person, but I always say a dream project would be to work on official movie merchandise. Whether it be Mondo, or specific movie studios like A24.
+  - q: 7
+    type: text
+    body: Let’s start with a bag of Chester’s Hot fries as an appetizer. Then I’ll have a pepperoni pizza from Mountain Mike’s with a butter beer from Universal Studios to wash it down. Then, let’s end off with a plate of freshly baked peanut butter chocolate chip cookies with a glass of almond milk as dessert. Most of these foods make me feel sick for hours after eating them, so let’s go out with a bang.
+  - q: 8
+    type: text
+    body: I’d snatch my 24x36 Fellowship of the Ring art print by Dan Mumford off the wall, my glass case containing all my favorite and rare enamel pins and I’d try to shove my ET plush underneath my arm as well.
+  - q: 9
+    type: text
+    body: I feel it should be pretty obvious if you’re familiar with my work, but I’d definitely say the Lord of the Rings is my favorite piece of pop culture. I watch the trilogy every year around fall time and they never get old. I will occasionally still pop in the bonus feature discs for inspiration.
+  - q: 10
+    type: text
+    body: Did you know that almost every Guillermo Del Toro film has a cheek mutilation scene in it? Characters in his films have had their cheeks sliced, cut, stabbed and shot.
+  - q: 11
+    type: lightning
+    style: script
+    body: Easy. Filmmaking.
+  - q: 12
+    type: text
+    body: Share no more than 3 posts a week, try to have at least one story post a day and I try to never repost the same image twice.
+  - q: 13
+    type: social
+    links:
+      - label: ursamajorsupply.com
+        url: https://ursamajorsupply.com/
+      - label: "@ursamajorsupply"
+        url: https://instagram.com/ursamajorsupply
+    note: "@ursamajorsupply on Instagram!"

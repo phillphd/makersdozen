@@ -1,0 +1,93 @@
+name: Derek Temple
+slug: derek-temple
+volume: 36
+date: 2020-09-09
+discipline: Illustration
+accent: blue
+bio: Derek Temple / Freelance Illustrator & Designer
+portrait: /images/derek-temple.webp
+gallery:
+  - src: /images/derek-temple-work-1.webp
+    caption: Work by Derek
+    ratio: 500/500
+  - src: /images/derek-temple-work-2.webp
+    caption: Work by Derek
+    ratio: 600/450
+answers:
+  - q: 1
+    type: text
+    body: Derek Temple / Freelance Illustrator & Designer
+  - q: 2
+    type: text
+    body: Animation was the true motivation growing up. From Saturday morning cartoons to the Disney classics, it sparked the creativity to think up my own characters and stories and bring them to life. As time goes on, that motivation changes. Now in the new era of social media, I’ve made some amazing connections with all types of artists/animators working on today’s cartoons and animated films. I'm motivated by these talented individuals on a daily basis to keep creating. I love to use that inspiration to create something that will turn around and motivate someone else. Knowing your art brings joy to someone's day, even for a moment, is wonderful.
+  - q: 3
+    type: text
+    body: "Don't compare your creativity to others. Everyone's skill set is different and someone is enjoying yours just as much as you're enjoying someone else's.\r
+
+      \r
+
+      It’s okay to fail and make mistakes. You're never going to create perfection on the first attempt."
+  - q: 4
+    type: text
+    body: "It would have to be a five-foot, cardboard AT-ST (from Return of the Jedi).\r
+
+      \r
+
+      This is my favorite for many reasons.\r
+
+      \r
+
+      It was something my dad and I decided to build out of the blue one day and really loved the challenge. Using cardboard, carpet tubes, toilet paper rolls, and lots of hot glue, we turned our idea into a reality and made a wearable AT-ST costume.\r
+
+      \r
+
+      What I enjoyed most about creating the AT-ST was being able to collaborate with my dad, blend our creativity, and truly work as a team."
+  - q: 5
+    type: text
+    body: "This is a tricky question!\r
+
+      \r
+
+      I have no clue what my future holds and I kind of like that. There's a lot that I still want to accomplish, but there's no real adventure in knowing what's ahead (nor can we predict it).\r
+
+      \r
+
+      I don't know what may become of my creativity. I just know that I have no intentions of quitting. I'll keep creating and challenging myself, create goals, and keep putting stuff out there that will make people smile, laugh or bring someone joy, even if it's for .03 seconds."
+  - q: 6
+    type: text
+    body: I would have to choose artist, Mike Mitchell. We could draw stick figures...I wouldn’t care what it was that we collaborated on! He has such a wide range of talent with his amazingly detailed portraits to his simple, cute and bold illustrations. I enjoy all his work.
+  - q: 7
+    type: text
+    body: A buttery Pecan waffle with syrup, five strips of bacon, 2 eggs over easy, 6oz sirloin (med rare), a box of Little Debbie brownies, and a white Russian to wash it down.
+  - q: 8
+    type: text
+    body: My sketchbooks, my laptop, an altoids tin full of memorable items, and an algae tuft (in a jar) named Gene.
+  - q: 9
+    type: text
+    body: Jurassic Park...hands down! It's that perfect background movie while I'm drawing and it's a tradition of mine to watch it every year around my birthday.
+  - q: 10
+    type: lightning
+    style: block
+    body: Although it may look like they only two eyes, Bees actually have five eyes.
+  - q: 11
+    type: text
+    body: A puppeteer for the Jim Henson Company. It always looked like it would be so fun to bring life into those colorful creatures.
+  - q: 12
+    type: text
+    body: "In the creative industry, I feel like social media is extremely valuable. I have generated a lot of sales and/or commissioned projects through Instagram alone. It can be an incredible tool to network with others in your field of interest, ask questions, and learn new things. There will always be someone out there that can teach you something. I've learned so much by simply reaching out and asking questions.\r
+
+      \r
+
+      I also make sure to always show my appreciation to those that reach out and support or share my work. Don’t get hung up on ’likes and comments’’, post things because you want to share it.\r
+
+      \r
+
+      And lastly, be supportive and be yourself!"
+  - q: 13
+    type: social
+    links:
+      - label: derektemple.com
+        url: https://www.derektemple.com/
+      - label: "@derektemple"
+        url: https://instagram.com/derektemple
+    note: "IG: @derektemple"

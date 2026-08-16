@@ -1,0 +1,67 @@
+name: Daniel Duke
+slug: daniel-duke
+volume: 6
+date: 2020-07-29
+discipline: Music
+accent: green
+bio: Daniel Duke / songwriter and musician
+portrait: /images/daniel-duke.webp
+gallery:
+  - src: /images/daniel-duke-work-1.webp
+    caption: Work by Daniel
+    ratio: 695/500
+  - src: /images/daniel-duke-work-2.webp
+    caption: Work by Daniel
+    ratio: 667/500
+answers:
+  - q: 1
+    type: text
+    body: Daniel Duke / songwriter and musician
+  - q: 2
+    type: text
+    body: When I was growing up I was surrounded by wonderful music and I always wanted to learn how to make it myself. The idea that you could create something from nothing has always felt so exciting to me. I started playing music when I was 11 and writing at 13, and I still get the same rush from writing/recording new music 17 years later.
+  - q: 3
+    type: text
+    body: I'd definitely tell myself that there's a million opportunities to make a good living out of music and to explore some of those avenues earlier. It took me a long time to discover the publishing industry and I still feel like I'm only just getting my teeth into it!
+  - q: 4
+    type: text
+    body: My favourite thing I've ever made is an unreleased track that I wrote last year. It's a really exciting track that I think is the summation of a lot of learning, development and experience from the last few years. I can't wait to share it with the rest of the world!
+  - q: 5
+    type: text
+    body: I've spent the last few years concentrating hard on an “artist career” – releasing albums, booking tours and building my brand. This has been a blast but what I've been working on recently is publishing, synch and writing for other folks. With little support for the live music industry during COVID and restrictions on venues and crowd sizes, live music is going to be hard. A lot of the industry will be pivoting to other profitable avenues and I'm looking for any opportunities to make sure that music is as sustainable as possible.
+  - q: 6
+    type: text
+    body: Right now I'd love to write a record with Julia Michaels. She's been a part of so many incredible songs in the last few years and it would be amazing to write something with her.
+  - q: 7
+    type: text
+    body: The food wouldn't really matter but I would eat an inhuman amount of whatever it is. No consequences right?
+  - q: 8
+    type: text
+    body: I'd have to choose between a bunch of guitars but I'd probably grab my old Seagull. It's about a quarter of the price of my other guitars and it's totally beat up but it's travelled the world with me and all those memories are wrapped up in the instrument. My mac is backed up to the cloud so I'd grab my Grandmother's old typewriter instead. It's the only other thing that I'd call irreplaceable.
+  - q: 9
+    type: text
+    body: Rubber Soul by the Beatles. It's not even their most popular album but I've always loved t. There's such an interesting selection of songs on that album and I always find something new to get excited about.
+  - q: 10
+    type: lightning
+    style: block
+    body: Hummingbirds are able to understand the concept of numerical order!
+  - q: 11
+    type: text
+    body: I'd own a woodshop or a studio. Somewhere I could make real, tangible things my hands.
+  - q: 12
+    type: text
+    body: "I think you've just got to be your authentic self. In a lot ways you can build a strong and memorable brand by letting people into that part of yourself or your life that they can really engage with. If people can relate to you as a person then they'll engage with the art you create on a whole other level.\r
+
+      \r
+
+      Personally I struggle with generating enough good content on a daily basis but, even so, I do think that frequent, high quality content is the key to a good social media presence."
+  - q: 13
+    type: social
+    links:
+      - label: danielduke.co.uk
+        url: https://www.danielduke.co.uk/
+      - label: "@iamdanduke"
+        url: https://twitter.com/iamdanduke
+      - label: "@danielduke"
+        url: https://instagram.com/danielduke
+    note: On Twitter @iamdanduke and Instagram @danielduke

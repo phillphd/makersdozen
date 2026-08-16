@@ -1,0 +1,63 @@
+name: Will Truran
+slug: will-truran
+volume: 52
+date: 2020-10-01
+discipline: Design
+accent: blue
+bio: Will Truran owner of Noble Folk Design and DM of Dungeons & Designers
+portrait: /images/will-truran.webp
+gallery:
+  - src: /images/will-truran-work-1.webp
+    caption: Work by Will
+    ratio: 500/500
+  - src: /images/will-truran-work-2.webp
+    caption: Work by Will
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Will Truran owner of Noble Folk Design and DM of Dungeons & Designers
+  - q: 2
+    type: text
+    body: O man... I feel like I’ve been “making” since I was given LEGO’s as a child or as my brother and I played in the woods making forts and endless stories. Both my parents were artists in their own rights which I am sure gave me permission to pursue it in my adulthood.
+  - q: 3
+    type: text
+    body: Never wait for it to be perfect to share it, include your friends, and help others as much as you can because their success is also your success.
+  - q: 4
+    type: text
+    body: I ran a clothing brand for a decade called Dead Flesh Co. It taught me to put my voice in my work and allowed me to donate money to non profits I truly love, like Solid Foundation and New City Kids (both out of NJ and both helping kids get ahead in life).
+  - q: 5
+    type: text
+    body: I am currently getting my MFA so that I can transition into teaching full time to help equip young adults to become makers for themselves.
+  - q: 6
+    type: text
+    body: Y’all know this is an impossible question right? There are so many amazingly talented people who continually inspire me and would be a total dream to work with. Tolkien changed my life with Lord of the Rings, so getting the chance to work on a book with him would be pretty awesome.
+  - q: 7
+    type: text
+    body: What did I do to get here!?! Maybe mom’s chicken parm. That’s always the best option.
+  - q: 8
+    type: text
+    body: My hard drives for sure. I don’t have ‘stuff’ I deeply care about but an old mentor gave me a German Shepard skull that I would also grab I think.
+  - q: 9
+    type: text
+    body: The original Star Wars trilogy (is that three things?). It will forever be the best trilogy (sorry LOTR) and a series I will always be stoked to sit down and marathon.
+  - q: 10
+    type: lightning
+    style: block
+    body: The Return Of The King has the highest body count of any movie with 836 deaths.
+  - q: 11
+    type: text
+    body: I originally wanted to be an architect, so that would be pretty sweet.
+  - q: 12
+    type: text
+    body: I don’t know. I use it inconsistently and often find myself hating the majority of what’s happening on most platforms. I’ve been trying to share work I loved making and that I feel could benefit someone from seeing... that being said since covid I have barely shared anything outside my podcast.
+  - q: 13
+    type: social
+    links:
+      - label: noblefolkdesign.com
+        url: https://noblefolkdesign.com/
+      - label: "@noblefolkdesign"
+        url: https://twitter.com/noblefolkdesign
+      - label: "@dndesignerspod"
+        url: https://twitter.com/dndesignerspod
+    note: "@noblefolkdesign & @dndesignerspod on twitter and instagram"

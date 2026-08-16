@@ -1,0 +1,62 @@
+name: Kevin Wilson
+slug: kevin-wilson
+volume: 3
+date: 2020-07-24
+discipline: Design
+accent: gold
+bio: Kevin M Wilson/Ape Meets Girl
+portrait: /images/kevin-wilson.webp
+gallery:
+  - src: /images/kevin-wilson-work-1.webp
+    caption: Work by Kevin
+    ratio: 1080/1080
+  - src: /images/kevin-wilson-work-2.webp
+    caption: Work by Kevin
+    ratio: 802/536
+answers:
+  - q: 1
+    type: text
+    body: Kevin M Wilson/Ape Meets Girl
+  - q: 2
+    type: text
+    body: An overly curious imagination as a kid, and wanting to realize and record some of those thoughts and ideas
+  - q: 3
+    type: text
+    body: After graduation the industry was extremely difficult to enter. In time the internet changed that, so my career really took off pretty late. So I guess the only advice I’d give myself is to hang in there, change is coming
+  - q: 4
+    type: text
+    body: My favourite is probably my Muppet Show piece, as it was a total passion project, essentially made for myself, so I was really happy to see it received so positively. But I’m probably most proud of my 10 Cloverfield Lane poster. It was quite an honour to be approached my Bad Robot and JJ Abrams to do that.
+  - q: 5
+    type: text
+    body: For me personally I’m working on some vinyl covers right now, which is new for me
+  - q: 6
+    type: text
+    body: Jim Henson and Frank Oz. They had a concept for a movie called The Cheapest Muppet Movie Ever Made’. The concept was that Gonzo was given creative control of the movie and he blew the budget on the big opening scene, so they have to make the rest of the movie on a shoestring. I would have loved to work with them on key art for that.
+  - q: 7
+    type: text
+    body: Oysters, Filet Mignon, mash potatoes, creamed spinach, thick cut bacon and an Omar Bradley (cocktail) from Keens Chophouse, NY.
+  - q: 8
+    type: text
+    body: The handwritten thank you note I received from JJ Abrams, and I’ll take a second to backup all my Photoshop settings
+  - q: 9
+    type: text
+    body: I haven’t had opportunity to work on it much, but I’d have to say Jurassic Park
+  - q: 10
+    type: lightning
+    style: block
+    body: The Crane Fly contains one of the most deadly venoms on earth, but has no means to administer it
+  - q: 11
+    type: lightning
+    style: script
+    body: Screenwriter.
+  - q: 12
+    type: text
+    body: I don’t use it enough. I see some people do social media to death, and it makes me cringe. I’m the opposite end of the scale. There is a happy medium but I’m yet to find it. But my philosophy is to always remain humble. There’s nothing worse than seeing boastful or self indulgent posts from others.
+  - q: 13
+    type: social
+    links:
+      - label: apemeetsgirl.com
+        url: https://www.apemeetsgirl.com/
+      - label: "@apemeetsgirl"
+        url: https://instagram.com/apemeetsgirl
+    note: "@apemeetsgirl pretty much everywhere"

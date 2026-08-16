@@ -1,0 +1,68 @@
+name: Sket One
+slug: sket-one
+volume: 22
+date: 2020-08-20
+discipline: Illustration
+accent: green
+bio: I have always been creative since a child.
+portrait: /images/sket-one.webp
+gallery:
+  - src: /images/sket-one-work-1.webp
+    caption: Work by Sket
+    ratio: 500/556
+  - src: /images/sket-one-work-2.webp
+    caption: Work by Sket
+    ratio: 500/534
+answers:
+  - q: 1
+    type: text
+    body: Sket One
+  - q: 2
+    type: text
+    body: I have always been creative since a child. I was very much into drawing everything from music logos to random art. Once hip hop came along it pretty much influenced me to be a graffiti artist.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Stay focused, figure out your artistic voice and don't trust everyone.
+  - q: 4
+    type: text
+    body: This changes constantly. Every project is an inspiration to create and out do what I have done in the past.
+  - q: 5
+    type: text
+    body: Brining my style a brand to a broader audience. Creating more.
+  - q: 6
+    type: text
+    body: I would love create collaboration pieces with some of the pop art greats that have passed on. Nike would be a dream project to create with.
+  - q: 7
+    type: menu
+    items:
+      - label: Surf n turf - Steak
+      - label: Lobster
+      - label: baked potato
+      - label: just really over indulge
+  - q: 8
+    type: text
+    body: My 2 vintage BMX and my hand painted Neil Blender skate deck
+  - q: 9
+    type: text
+    body: Vaughn Bode Comics
+  - q: 10
+    type: lightning
+    style: block
+    body: Bears don't poop during hibernation
+  - q: 11
+    type: lightning
+    style: script
+    body: Teach.
+  - q: 12
+    type: text
+    body: Promote, take the time to interact and be kind.
+  - q: 13
+    type: social
+    links:
+      - label: sket-one.com
+        url: https://sket-one.com
+      - label: "@sket_one"
+        url: https://instagram.com/sket_one
+    note: Instagram @sket_one

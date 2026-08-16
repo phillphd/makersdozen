@@ -1,0 +1,61 @@
+name: Matthew Luxich
+slug: matthew-luxich
+volume: 12
+date: 2020-08-06
+discipline: Illustration
+accent: blue
+bio: Matthew J.
+portrait: /images/matthew-luxich.webp
+gallery:
+  - src: /images/matthew-luxich-work-1.webp
+    caption: Work by Matthew
+    ratio: 500/500
+  - src: /images/matthew-luxich-work-2.webp
+    caption: Work by Matthew
+    ratio: 500/501
+answers:
+  - q: 1
+    type: text
+    body: Matthew J. Luxich / Mattcandraw / Designer, Director, Illustrator
+  - q: 2
+    type: text
+    body: I always was doodling from an early age. Whether it was with crayon on household walls (parental authorities were not amused) to pencil sketches on any piece of scrap paper I came across, I just did. When it came to deciding to go college or go get a job art school seemed like the way to go. Been hustling ever since in some form of design and/or illustration related field.
+  - q: 3
+    type: text
+    body: Take it all in. Do not be narrow minded. Remember you don't know everything out of the gate. Make allies, not enemies but also it's ok to burn some bridges when they need to be set on fire. Don't look back.
+  - q: 4
+    type: text
+    body: Oh wow, this is a hard question. Every illustration/product I work on at the time is my favorite thing till I walk away from it to work on something else. I guess if I had to be pick I would go with the design and illustration work I did on the boardgame, Quelf. Its not my best piece of work but at the time it changed everything. The original company, Wiggity Bang games that owned it made a deal with me where they would give me less of a payment up front but i would get additional income if it hit certain goals. The game winded up making it on the shelves of major retailers across the country and all goals were hit and then some. Financially it was the gift that kept on giving changing my life for my family and I.
+  - q: 5
+    type: text
+    body: For design, focusing more an equal balance between aesthetics and functionality. For illustration, just having fun and making as many silly, kitschy things I can.
+  - q: 6
+    type: text
+    body: I always wanted to do a children's book. A friend came to me awhile ago with an idea to do a visual version of Jerry Lewis's version of "The Announcer's Test". The more we talked about it the more of an insane undertaking it would visually become and we scrapped the idea. It would have been cool to get Jerry's blessing and tie it the Muscular Dystrophy Association so the proceeds would have gone to a good cause.
+  - q: 7
+    type: text
+    body: Pizza, light sauce, extra cheese. 6 pack of Yard's Pale Ale. I'm simple.
+  - q: 8
+    type: text
+    body: Kenner 1979 Alien Doll, 1977 Godzilla Shogun Warrior, worn out Polaroid of my wife in a bathing suit tailed to my bulletin board.
+  - q: 9
+    type: text
+    body: The original trilogy
+  - q: 10
+    type: lightning
+    style: block
+    body: Ringworm gets its name because of its appearance. No actual worm(s) are involved.
+  - q: 11
+    type: text
+    body: Stockbroker or doing stuff like that hipster big dude on HGTV's "Home Town"
+  - q: 12
+    type: text
+    body: Post fun personable stuff (no politics, or other forced beliefs). Ask questions in the post to get people to interact. If you are trying to use it as a promotion to sell something give Instragram's promotion program a go. It's 5 bucks a day and reaches thousands. So far every time i used it, It payed for itself and I have broken even on that product's production itself in sales and generated sales on other products in the process. I have also gained over 600 new followers combined on the 4 promotions i have done so far. Oh, yeah and post often. Don't let people forget about you.
+  - q: 13
+    type: social
+    links:
+      - label: mattcandraw.com
+        url: https://www.mattcandraw.com
+      - label: "@mattcandraw"
+        url: https://instagram.com/mattcandraw
+    note: "@mattcandraw on instagram"

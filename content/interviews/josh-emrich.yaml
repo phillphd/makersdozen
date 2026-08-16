@@ -1,0 +1,62 @@
+name: Josh Emrich
+slug: josh-emrich
+volume: 31
+date: 2020-09-02
+discipline: Design
+accent: gold
+bio: Honestly, it’s very satisfying when people fall in love with something you made and are willing to put their hard-earned money down to…
+portrait: /images/josh-emrich.webp
+gallery:
+  - src: /images/josh-emrich-work-1.webp
+    caption: Work by Josh
+    ratio: 400/600
+  - src: /images/josh-emrich-work-2.webp
+    caption: Work by Josh
+    ratio: 400/600
+answers:
+  - q: 1
+    type: text
+    body: Emrich Office
+  - q: 2
+    type: text
+    body: Honestly, it’s very satisfying when people fall in love with something you made and are willing to put their hard-earned money down to acquire it.
+  - q: 3
+    type: text
+    body: Artistic skill is important, but you have to become competent in things you don’t love in order to actually be a good artist and maker.
+  - q: 4
+    type: text
+    body: Whatever I’m making NOW because I always want to be learning and surpassing what came before. I have a really hard time looking back, and enjoying something that I’ve made. The best is yet to come, I hope!
+  - q: 5
+    type: text
+    body: Currently, premium craft beer and board games are the two areas I’m focused on. Covid and Politics have really disrupted everything, so I think trends are accelerating at a much faster pace. Pre-Covid, the audience for these products would come to you at beer festivals and board game conferences. But now, we have to go directly to customers. It’s a much more aggressive approach.
+  - q: 6
+    type: text
+    body: I have four brilliant kids at home — at least Katie and I think so! Someday, when they are adults, I’d love to collaborate with them as equals. I want work on something they’re passionate about and contribute everything I’ve learned, but not be in charge. That would be a maker parent’s dream.
+  - q: 7
+    type: text
+    body: ...
+  - q: 8
+    type: text
+    body: My MacBook Pro and an art of Snow White book signed by several of Disney’s nine old men.
+  - q: 9
+    type: text
+    body: The Iron Giant
+  - q: 10
+    type: lightning
+    style: block
+    body: "Fact: There is no such thing as a useless fact."
+  - q: 11
+    type: lightning
+    style: script
+    body: Teacher.
+  - q: 12
+    type: text
+    body: Whatever you do, be consistent and truthful.
+  - q: 13
+    type: social
+    links:
+      - label: emrich.co
+        url: https://emrich.co/
+      - label: "@emrichoffice"
+        url: https://instagram.com/emrichoffice
+    note: Instagram = @emrichoffice

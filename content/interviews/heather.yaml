@@ -1,0 +1,61 @@
+name: Heather
+slug: heather
+volume: 56
+date: 2020-10-07
+discipline: Design
+accent: blue
+bio: I actually stumbled into design on accident.
+portrait: /images/heather.webp
+gallery:
+  - src: /images/heather-work-1.webp
+    caption: Work by Heather
+    ratio: 500/500
+  - src: /images/heather-work-2.webp
+    caption: Work by Heather
+    ratio: 450/563
+answers:
+  - q: 1
+    type: text
+    body: Heather
+  - q: 2
+    type: text
+    body: I actually stumbled into design on accident. Luckily I was good at it (and enjoyed it), but it wasn’t my first career choice.
+  - q: 3
+    type: text
+    body: Asking for help is okay if you don’t know how to do something. There is no shame in learning late.
+  - q: 4
+    type: text
+    body: I made a book about abandoned houses for one of my classes. I took all of the photographs and I wrote the story/poetry inside, I really like it.
+  - q: 5
+    type: text
+    body: This is a hard question... personally, I’m not sure where I’m headed. But graphic design as a whole, that is also tricky to me. There are so many different styles and mediums for design that are still used, print to digital. I can’t offer a solid answer, but I’m excited to see where it all goes as well.
+  - q: 6
+    type: text
+    body: There are so many choices! I honestly would love to collaborate with Gabby Ramirez to create a story about her space babes!
+  - q: 7
+    type: text
+    body: Hayashi rice made by Nami because her recipes are amazing!
+  - q: 8
+    type: text
+    body: I’d save as much of my limited edition Destiny 2 items as I could.
+  - q: 9
+    type: text
+    body: All Star by Smash Mouth
+  - q: 10
+    type: lightning
+    style: block
+    body: You’re more likely die from a lightening strike than being killed by a shark.
+  - q: 11
+    type: text
+    body: I’d love to try out illustration or writing. I’ve dabbled in both a little, but it’d be fun to study it more.
+  - q: 12
+    type: text
+    body: At this point in our lives, it’s essential. I think a lot of people need to not focus on the likes and just do it for fun.
+  - q: 13
+    type: social
+    links:
+      - label: instagram.com/heathergraeber
+        url: https://www.instagram.com/heathergraeber/
+      - label: "@heathergraeber"
+        url: https://instagram.com/heathergraeber
+    note: Twitter and Instagram! I’m not super active on both but I have a presence there to some degree. (@heathergraeber)

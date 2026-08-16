@@ -1,0 +1,58 @@
+name: Grizzly Wheeler
+slug: grizzly-wheeler
+volume: 42
+date: 2020-09-17
+discipline: Video
+accent: green
+bio: Josh aka Grizzly / Grizzly Wheeler / Owner
+portrait: /images/grizzly-wheeler.webp
+gallery:
+  - src: /images/grizzly-wheeler-work-1.webp
+    caption: Work by Grizzly
+    ratio: 500/500
+  - src: /images/grizzly-wheeler-work-2.webp
+    caption: Work by Grizzly
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Josh aka Grizzly / Grizzly Wheeler / Owner
+  - q: 2
+    type: text
+    body: In our opinion there are very few things in life that are as rewarding, as helping bring an idea to life, particularly as merch in our case.
+  - q: 3
+    type: text
+    body: Slow down every once in a while and absorb the progress of the journey, it truly is the best part of the adventure. For me arriving at the destination, simply triggers my mind to think what's next?
+  - q: 4
+    type: text
+    body: Practice jerseys for my son's soccer team, and tshirts for my daughter's best friends birthday she designed. Getting paid to print rad artwork by designers is about as cool a life I could have ever imagined, but working with my kids to bring an idea to life they get to share with people and take ownership of is the absolute coolest.
+  - q: 5
+    type: text
+    body: Less humans and more automation. It's a sad fact, but Terminator 2 and Idiocracy have become documentaries and bills don't take a leave of absence.
+  - q: 6
+    type: text
+    body: I would hangout with Mitch Hedburg for the day at Cracker Barrel playing checkers and people watching, while enjoying unlimited refills of sweet tea to keep us from choking on the cornbread muffins. That's probably not much of a collaboration, but I have to pinch myself every morning anyways because of all the people we've worked with on projects, so hopefully that response is better than an answer from Sean Connery on Jeopardy?
+  - q: 7
+    type: text
+    body: Buttered popcorn Jelly Belly's bedazzled all over two Krispy Kreme doughnuts with a Five Guys cheeseburger in the middle.
+  - q: 8
+    type: text
+    body: The hidden can with all the cash in it for my gastric bypass surgery I have to get after I beat Joey Chestnut on July 4th in 5 years.
+  - q: 9
+    type: text
+    body: Blockbuster Video, it was the routine and roller coaster of uncertainty, if the movie or video game was gonna be there you were on a mission to get. I was more of a gamer, and we were poor so buying the game was not an option, but the first time I found a copy of NBA Jam was a glorious day.
+  - q: 10
+    type: text
+    body: You can call ahead to Olive Garden and get on the wait list instead of standing outside on Friday night for an hour like a dingus.
+  - q: 11
+    type: text
+    body: Own a fireworks store. It's still a possibility, yeah baby (picture me saying that last part with a hairy chest and Austin Powers voice)
+  - q: 12
+    type: text
+    body: It's not real, it can be far more toxic than productive, it's just a tool so use it that way. I'm also becoming a boring old fart and prefer to make memories in person the old fashioned way, like a human.
+  - q: 13
+    type: social
+    links:
+      - label: grizzlywheeler.com
+        url: https://www.grizzlywheeler.com/
+    note: Grizzly Wheeler just give it a Goog, if you accidentally buy a 4 wheeler or boxset of Grizzly Adams, it's not my fault you gave it a Bing instead:)

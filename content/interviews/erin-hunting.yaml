@@ -1,0 +1,63 @@
+name: Erin Hunting
+slug: erin-hunting
+volume: 17
+date: 2020-08-13
+discipline: Illustration
+accent: purple
+bio: Since l was a kid l’ve been compelled to create drawings and stories, so it was never really a decision or l never needed much motivation…
+portrait: /images/erin-hunting.webp
+gallery:
+  - src: /images/erin-hunting-work-1.webp
+    caption: Work by Erin
+    ratio: 500/666
+  - src: /images/erin-hunting-work-2.webp
+    caption: Work by Erin
+    ratio: 500/576
+answers:
+  - q: 1
+    type: text
+    body: Erin Hunting
+  - q: 2
+    type: text
+    body: Since l was a kid l’ve been compelled to create drawings and stories, so it was never really a decision or l never needed much motivation for the most part.
+  - q: 3
+    type: text
+    body: To be more patient with myself and remember that this indeed is a journey, not a destination. Also, that every creator has their own unique voice and perspective and are all worthy of being heard.
+  - q: 4
+    type: text
+    body: Hm, that is a tough one! Personally it’s hard to say since l have been drawing for awhile now, but professionally it would be my first picture book. It was always a dream of mine to be a published story book illustrator and a project like that involves juggling a lot of spinning plates which I am proud of achieving.
+  - q: 5
+    type: text
+    body: Illustration and the art world is constantly moving and evolving but l would like to think that we will see and hear more people’s stories being told and shown from a diverse background, which we are already beginning to see. I think we may see more independent artists flourish and thrive without the usually route of success too.
+  - q: 6
+    type: text
+    body: Gosh that’s a hard one! There are so many artists and creators out there I admire, but I would love to hang out with Chuck Jones for a day. Not sure what we would collaborate on exactly but l would love to pick his brains and see him work up close and personal.
+  - q: 7
+    type: text
+    body: Hot chips/fries with ketchup. I’m a simple gal!
+  - q: 8
+    type: text
+    body: My Garfield phone and Copic Markers.
+  - q: 9
+    type: text
+    body: Definitely Gremlins! I love drawing those guys and never seem to tire or playing around with their designs. The TMNT crew would be a close second.
+  - q: 10
+    type: lightning
+    style: block
+    body: I am right handed but eat (with cutlery) left handed!
+  - q: 11
+    type: text
+    body: Something that involves working with animals.
+  - q: 12
+    type: text
+    body: To be personable but not too personal, as l think it’s nice to keep something for yourself. Also let your social media reflect facets of yourself, as people will recognise honesty and resonate with that, more than trying too hard and being something that you’re not.
+  - q: 13
+    type: social
+    links:
+      - label: erinhunting.com
+        url: https://www.erinhunting.com/
+      - label: "@erinhunting"
+        url: https://instagram.com/erinhunting
+      - label: "@erinlhunting"
+        url: https://twitter.com/erinlhunting
+    note: I am @erinhunting on Instagram and @erinlhunting on Twitter!

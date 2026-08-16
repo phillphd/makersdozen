@@ -1,0 +1,91 @@
+name: Blake Stevenson
+slug: blake-stevenson
+volume: 10
+date: 2020-08-04
+discipline: Illustration
+accent: green
+bio: Blake Stevenson / Jetpacks and Rollerskates / Shopify / UX,Art Direction, Illustration, All the things!
+portrait: /images/blake-stevenson.webp
+gallery:
+  - src: /images/blake-stevenson-work-1.webp
+    caption: Work by Blake
+    ratio: 500/500
+  - src: /images/blake-stevenson-work-2.webp
+    caption: Work by Blake
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Blake Stevenson / Jetpacks and Rollerskates / Shopify / UX,Art Direction, Illustration, All the things!
+  - q: 2
+    type: text
+    body: As a kid I watched a lot of cartoons. Then found out that actual people made them. I then told myself "Well, then I can make stuff too!"
+  - q: 3
+    type: text
+    body: Be creative with everything you do. Embrace the weirdness, it's a super power don't hide it. Eventually people will start to praise you for it.
+  - q: 4
+    type: text
+    body: The first skateboard design I ever did was a pretty big deal. As a kid who was so obsessed with 90s skate culture it was one of my "you've made it moments." Or making my own ideas come to life. There's something magical about creating something out of nothing.
+  - q: 5
+    type: text
+    body: I am not a damn fortune teller!
+  - q: 6
+    type: text
+    body: "I have 2 people and I just admire their work so much. The answer might change given the day/time/mood.\r
+
+      \r
+
+      Joe Ledbetter: Toy designer. He was the guy that shifted my head in the direction of fringe/alternative trends. The first time I saw his toy designs it felt special and so different than anything else going on at the moment.\r
+
+      \r
+
+      JG Quintel: Creator of Regular Show/Close Enough. Something about his character designs and humour speak to me. It's juvenile but so creative and honestly kind of the narrative that is going in my head at all times.\r
+
+      \r
+
+      What would we work on together.... hmm... ANYTHING! toys! posters! pitching cartoon ideas! breakfast cereals!"
+  - q: 7
+    type: text
+    body: "Starter:\r
+
+      A solid bowl of ramen.\r
+
+      \r
+
+      Main:\r
+
+      Tacos from reputable taco place with a side of NYC style pizza.\r
+
+      \r
+
+      Dessert:\r
+
+      Dole whip or any sort of fruity based frozen yogurt treat.\r
+
+      \r
+
+      Drink:\r
+
+      A nice beer? Something not too hoppy (It won't mix with anything above well)."
+  - q: 8
+    type: text
+    body: It's 2020 dammit! Most things are saved in the cloud\, watch that sucker burn! ... If I were to grab something, My wooden banana board made from an old water ski and roller skate trucks. It was made for me by a friend and I rode it everywhere, now it sit one my bookshelf as a reminder of a simpler time. Everything else could be replaced or purchased again.
+  - q: 9
+    type: text
+    body: My Yogi Bear DVD collection. I love those Hanna-Barbera cartoons so much. The style and simplicity have always made me get excited to create things.
+  - q: 10
+    type: lightning
+    style: block
+    body: Fact! This question is boring! :P ... I just don't have any useless facts on hand.
+  - q: 11
+    type: text
+    body: Not sure really. Anything that would take me to other countries and properly experience them.
+  - q: 12
+    type: text
+    body: Show what your doing, try and start a dialogue (it's always hard)... Inject your opinion but only if it is helpful. Don't be a troll. Share in unexpected places, you might find some interesting new followers of your work.
+  - q: 13
+    type: social
+    links:
+      - label: jnrshop.com
+        url: http://jnrshop.com/
+    note: https://www.instagram.com/jetpacksandrollerskates/

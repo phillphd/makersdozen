@@ -1,0 +1,61 @@
+name: Zak Kinsella
+slug: zak-kinsella
+volume: 35
+date: 2020-09-08
+discipline: Illustration
+accent: gold
+bio: I loved comics growing up, and nothing else has ever been more appealing than telling stories in comics.
+portrait: /images/zak-kinsella.webp
+gallery:
+  - src: /images/zak-kinsella-work-1.webp
+    caption: Work by Zak
+    ratio: 500/650
+  - src: /images/zak-kinsella-work-2.webp
+    caption: Work by Zak
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Zak Kinsella
+  - q: 2
+    type: text
+    body: I loved comics growing up, and nothing else has ever been more appealing than telling stories in comics.
+  - q: 3
+    type: text
+    body: Charge in. Your art is part of your voice, but you're the only advocate for it. So you need to speak up more, and asking more questions about where you need to go next will only be a benefit.
+  - q: 4
+    type: text
+    body: Spooks in Savannah. Specifically because not only was it my first big auto-bio book, but I got to tell both a story about ghosts, and also make a point that mental illness isn't caused by said ghosts or demons. There's a large historical precedent for that in religious families, and that stigma needs to end so folks can get the help they need from professionals.
+  - q: 5
+    type: text
+    body: With cons having gone on hiatus, I couldn't 100% say but my plan is to move to L.A. I want more opportunities for my art, and I find them more & more out west. Like I said before, I love comics, but I also love galleries, illustration & animation. I'd like to have all of those options available to me on a larger scale.
+  - q: 6
+    type: text
+    body: A few years back I illustrated a short story about Hattie McDaniel. I would love to have some time with here to really write & draw a graphic novel about her life being the first black Academy Award winner who did it in a (to this day) racist system & society. Her award is actually lost at this moment, and that's a big part of it; however I think her being able to tell her own story of how hard life was for a successful Black woman would be well worth having out in the world.
+  - q: 7
+    type: text
+    body: Oh man, it'll always be hot wings, and TX BBQ specifically made with post oak as the wood we're smoking with. And don't forget the jalapeño hot links. That's what I grew up on in College Station. I'll wash it down with a couple of those glass bottle Cokes from Mexico.
+  - q: 8
+    type: text
+    body: Since I work on iPad Pro I'd nab that, and my original art from Claire Wendling. She is such a sweet person, and a huge influence. I gotta keep that. I also have a Jaime Hernandez original I'd try to nab at the same time too!
+  - q: 9
+    type: text
+    body: Akira. Always Akira - I think it's the seminal work of science fiction for me, both the film and the manga. I can remember the instant I first saw it growing up, and the awe I felt seeing it on the big screen for the first time a few years ago. It stands alone at the top of the mountain.
+  - q: 10
+    type: lightning
+    style: block
+    body: Infrasound, or low frequency sounds, can cause similar phenomena that folks associate with spooky ghost hauntings.
+  - q: 11
+    type: text
+    body: I would be a toy designer/sculptor. I think doing action figures would be a pretty sweet gig.
+  - q: 12
+    type: text
+    body: The more personal the better. I want to create personal connections with the work I do, and with the people I engage with. Which means also knowing how to read the room, and generally not be a human trash bag. Our community is small, and making sure it's welcoming to everyone is a place I like to live with in regards to social media.
+  - q: 13
+    type: social
+    links:
+      - label: zakkinsella.com
+        url: http://zakkinsella.com/
+      - label: "@ZakKinsella"
+        url: https://twitter.com/ZakKinsella
+    note: "@ZakKinsella on Twitter & Instagram mostly. I do have a YouTube channel I'm working on launching, but it's not going to actually be focused on my work #plottwist"

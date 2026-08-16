@@ -1,0 +1,63 @@
+name: Ramenana
+slug: ramenana
+volume: 34
+date: 2020-09-07
+discipline: Illustration
+accent: green
+bio: It's fun sharing things you make and just being able to hold something you created is a cool feeling.
+portrait: /images/ramenana.webp
+gallery:
+  - src: /images/ramenana-work-1.webp
+    caption: Work by Ramenana
+    ratio: 500/500
+  - src: /images/ramenana-work-2.webp
+    caption: Work by Ramenana
+    ratio: 442/500
+answers:
+  - q: 1
+    type: text
+    body: Ramenana
+  - q: 2
+    type: text
+    body: It's fun sharing things you make and just being able to hold something you created is a cool feeling.
+  - q: 3
+    type: text
+    body: Work on your skills and make things you love more than focusing on having a variety of merch.
+  - q: 4
+    type: text
+    body: "\"I'll fuck you up\" sticker of Isabelle from animal crossing."
+  - q: 5
+    type: text
+    body: Figuring out how to prosper during a pandemic
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: Can't think of anyone
+  - q: 7
+    type: text
+    body: Taco bell so i can shit myself when they electrocute me on the chair they'll have to clean my mess. Oh and a baja blast.
+  - q: 8
+    type: text
+    body: My sketchbooks
+  - q: 9
+    type: text
+    body: Star Wars
+  - q: 10
+    type: lightning
+    style: block
+    body: Hot cheetos were invented by a janitor. God bless him.
+  - q: 11
+    type: text
+    body: Something quiet like a librarian or a secretary.
+  - q: 12
+    type: text
+    body: Pretty important to have an online presence to build your brand and find a following but also time and soul sucking. Balance is key.
+  - q: 13
+    type: social
+    links:
+      - label: danextgeneration.com
+        url: https://www.danextgeneration.com/
+      - label: "@ramenanaa"
+        url: https://instagram.com/ramenanaa
+    note: "@ramenanaa on ig"

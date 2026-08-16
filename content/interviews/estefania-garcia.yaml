@@ -1,0 +1,61 @@
+name: Estefania Garcia
+slug: estefania-garcia
+volume: 21
+date: 2020-08-19
+discipline: Illustration
+accent: purple
+bio: Stef (beanpolice on IG)
+portrait: /images/estefania-garcia.webp
+gallery:
+  - src: /images/estefania-garcia-work-1.webp
+    caption: Work by Estefania
+    ratio: 500/500
+  - src: /images/estefania-garcia-work-2.webp
+    caption: Work by Estefania
+    ratio: 752/500
+answers:
+  - q: 1
+    type: text
+    body: Stef (beanpolice on IG)
+  - q: 2
+    type: text
+    body: I've always liked art and drawing since as long as I could remember. Cartoons and comic books have always been my main inspiration and I wanted to create similar things. And also I think that from a young age I knew that I wanted to be part of a creative field so I was motivated to make that a reality.
+  - q: 3
+    type: text
+    body: Just keep going, keep creating even if it doesn't turn out "right" or you don't really know what or where you're doing. Ultimately all these experiences will help shape up who you are as an artist. The journey is always a work in progress
+  - q: 4
+    type: text
+    body: I'm not sure if I have a favorite thing I've ever made. I tend to get over my work pretty fast and while I like a lot of what I've done I don't like to have favorites (I love all my children equally lol). I feel like every piece serves a purpose, sometimes you learn something new that you can apply it to a future piece and so on.
+  - q: 5
+    type: text
+    body: Honestly I'm not sure. I'm a day by day type of gal because thinking of the future with all its endless possibilities can get overwhelming for me. But one of my main goals has always been to create illustrations for publications, so hopefully I will get to do that in the near future. And of course entering new art shows or events in new cities would also be a cool thing to do.
+  - q: 6
+    type: text
+    body: I love Takashi Muarakami and I doubt I'll ever get to collaborate but it would be cute to get together and create a children's book featuring Kiki and Kaikai.
+  - q: 7
+    type: text
+    body: Woah, that's dire. Hmmm tonkotsu ramen from tatsuya
+  - q: 8
+    type: text
+    body: Oh no! This is hard! Probably my signed James Jean poster but I would also want to save all my anime figurines ;_;
+  - q: 9
+    type: text
+    body: Singin' in the Rain. I've watched that movie like 500 times and I'll never get tired of it and it's an era of cinema that I find fascinating
+  - q: 10
+    type: lightning
+    style: block
+    body: Uhhhh my cats love to destroy my brushes
+  - q: 11
+    type: text
+    body: Maybe something related to travel. Like an interpreter or something like that
+  - q: 12
+    type: text
+    body: This is something I'm still working on but mainly it's to not see posting on social media as the be all end all. Sometimes a little detachment is ok. I feel like for many artists Instagram is so ingrained in how we work, how we network, how we find new opportunities. I have to remind myself to not feel pressured to create just for Instagram, don't feel pressured to create to please an algorithm and don't jump on bandwagons because of fomo. Basically listen to yourself and don't force yourself to create for something or someone else.
+  - q: 13
+    type: social
+    links:
+      - label: beanpolice.com
+        url: https://www.beanpolice.com
+      - label: "@beanpolice"
+        url: https://instagram.com/beanpolice
+    note: Find me @beanpolice on Instagram!

@@ -1,0 +1,64 @@
+name: Daniel Clark
+slug: daniel-clark
+volume: 24
+date: 2020-08-24
+discipline: Illustration
+accent: blue
+bio: Honestly, it’s the only thing I was ever good at.
+portrait: /images/daniel-clark.webp
+gallery:
+  - src: /images/daniel-clark-work-1.webp
+    caption: Work by Daniel
+    ratio: 500/500
+  - src: /images/daniel-clark-work-2.webp
+    caption: Work by Daniel
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Daniel Clark
+  - q: 2
+    type: text
+    body: Honestly, it’s the only thing I was ever good at.
+  - q: 3
+    type: text
+    body: Make time for passion projects. In the end they are what make you happiest, and more often than not, are what get you noticed.
+  - q: 4
+    type: text
+    body: Our murals for Oishei Children’s hospital. It was our first big job as pretend friends and was a really rewarding.
+  - q: 5
+    type: text
+    body: Personally, it’s always going to be to push pretend friends to the next level. To work with new exciting clients or trying new mediums.
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: I want to make parade floats with Kevin and Jody
+  - q: 7
+    type: text
+    body: McDonald’s Double cheeseburger no pickle no onions with fries and a large diet coke
+  - q: 8
+    type: text
+    body: All our toys and ear hats haha
+  - q: 9
+    type: text
+    body: Gotta be Disney
+  - q: 10
+    type: lightning
+    style: block
+    body: There are more camels in Australia than any other country
+  - q: 11
+    type: lightning
+    style: script
+    body: I’d love to work in the movies.
+  - q: 12
+    type: text
+    body: No one can hire you if they can’t find you. So we always try to post as often as we can, but we also try to not spend a lot of tome making posts just to make posts. The goal is always to have something to share that could also potentially become a print or used in some other way.
+  - q: 13
+    type: social
+    links:
+      - label: wearepretendfriends.com
+        url: https://wearepretendfriends.com
+      - label: "@wearepretendfriends"
+        url: https://instagram.com/wearepretendfriends
+    note: "Ig: @wearepretendfriends or just search pretend friends on Dribbble"

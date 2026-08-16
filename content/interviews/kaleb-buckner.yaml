@@ -1,0 +1,62 @@
+name: Kaleb Buckner
+slug: kaleb-buckner
+volume: 20
+date: 2020-08-18
+discipline: Video
+accent: blue
+bio: Kaleb Buckner / Always Abounding / Co-founder, Business Development & Creative
+portrait: /images/kaleb-buckner.webp
+gallery:
+  - src: /images/kaleb-buckner-work-1.webp
+    caption: Work by Kaleb
+    ratio: 600/512
+  - src: /images/kaleb-buckner-work-2.webp
+    caption: Work by Kaleb
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Kaleb Buckner / Always Abounding / Co-founder, Business Development & Creative
+  - q: 2
+    type: text
+    body: A desire to help others, be a solution to their problems.
+  - q: 3
+    type: text
+    body: Don’t be afraid to put yourself out there sooner. Your work and perspective are needed in the marketplace!
+  - q: 4
+    type: text
+    body: A series of food review vlogs for local restaurants. It was 100% free work, but I got to see first hand how engaging content can help other businesses grow.
+  - q: 5
+    type: text
+    body: Highly produced video to engage with internal/communications, not just advertising. The world is using video more and the lower quality work for internal communication and networking will be relaxed by intentional, highly professional video.
+  - q: 6
+    type: text
+    body: Hands down, Roger Deakins and Donald Miller. Talk about an incredible duo for a video campaign! It would be a project that would bring awareness and support to stopping the sex trafficking industry.
+  - q: 7
+    type: text
+    body: The biggest mound of mozzarella sticks that money can buy. Next question.
+  - q: 8
+    type: text
+    body: Our Pelican with our camera bodies and lenses and our polaroids of being on set with our team... and a bottle of Blantons. Everything else insurance will cover.
+  - q: 9
+    type: text
+    body: O, Brother Where Art Thou? It has my favorite DP (Deakins), my favorite genre of music (bluegrass) and one of the best stories that I always catch something new from.
+  - q: 10
+    type: lightning
+    style: block
+    body: In most advertisements, the time displayed on watches/clocks is 10:10.
+  - q: 11
+    type: lightning
+    style: script
+    body: Professional Studio Musician.
+  - q: 12
+    type: text
+    body: Check it once a day, no more. You need BALANCE! Also - On a professional page (freelance or organization) post the work you love and curate it (but don’t try to be perfect, there’s a difference.) we’re very opinionated about social media!
+  - q: 13
+    type: social
+    links:
+      - label: alwaysabounding.net
+        url: https://www.alwaysabounding.net
+      - label: "@always.abounding"
+        url: https://instagram.com/always.abounding
+    note: "@always.abounding"

@@ -1,0 +1,62 @@
+name: Ernie Zielsdorf
+slug: ernie-zielsdorf
+volume: 32
+date: 2020-09-03
+discipline: Video
+accent: blue
+bio: Ernie Zielsdorf / Lightning & Arrows
+portrait: /images/ernie-zielsdorf.webp
+gallery:
+  - src: /images/ernie-zielsdorf-work-1.webp
+    caption: Work by Ernie
+    ratio: 500/502
+  - src: /images/ernie-zielsdorf-work-2.webp
+    caption: Work by Ernie
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Ernie Zielsdorf / Lightning & Arrows
+  - q: 2
+    type: text
+    body: Honestly, I’m not exactly sure, but it’s legitimately the only thing I ever wanted to be since I was a kid. I just knew I loved drawing and doing creative stuff.
+  - q: 3
+    type: text
+    body: Do more art, more consistently. It’s one of those things that I knew I wanted to do, but for the longest time never did it in my free time. And the more you do, the better you get. Doesn’t matter if it’s “real” paid work for a client or anything, just practice doing what you like.
+  - q: 4
+    type: text
+    body: It’s hard to choose one, but the first thing that comes to mind is when I was a kid I did this collection of freehand drawings of different characters from Doug. I was so impressed with myself that I hadn’t traced and thought they looked really good. I at some point soon after that misplaced them, but I always think back to those because I think it was a little project I did for myself that gave me a lot of confidence in what I was doing.
+  - q: 5
+    type: text
+    body: I’ve seen some short animation stuff popping up more lately, and it’s something I’m definitely intrigued by. It seems like something that could become a bigger thing, like not just having a logo or something, but having some of those motion pieces as a part of the package to use in various ways seems like something that I could totally see becoming more popular.
+  - q: 6
+    type: text
+    body: This is a funny one because the things that I always think would be fun are working with local places that I enjoy, like a small coffee or ice cream shop, which is probably totally doable if I just threw it out there to some of those places. Haha. So if I’m dreaming bigger, I think it would be fun to do some merch with Zac Brown Band.
+  - q: 7
+    type: text
+    body: Honestly pretty much anything BBQ. Some big spread with ribs, brisket, pulled pork, creamed corn, mac & cheese, corn bread, sweet tea…that would be perfect.
+  - q: 8
+    type: text
+    body: So I have a couple of shoe boxes with things I’ve collected over the years and I’d probably go for those. One’s got any card or note my wife has ever given me, one’s just packed full of stickers, one has my Inch X Inch button collection, one has a bunch of old hang tags I’ve collected from different articles of clothing and whatnot. But they’re all just stacked together, so I think I’d go for those.
+  - q: 9
+    type: text
+    body: If I had to choose just one, it’d be Lords of Dogtown. I love that movie, and feel inspired in some way every time I watch it.
+  - q: 10
+    type: text
+    body: The Beatles tried to purchase the rights to The Lord of the Rings to make their own movie, but JRR Tolkien wouldn’t sell to them, because he didn’t like the band.
+  - q: 11
+    type: text
+    body: I think it’d have to be woodworking or video. I’ve tried a little of each, and they both seem fun.
+  - q: 12
+    type: text
+    body: First off is posting consistently. That way, my work should be popping up in front of people on a regular basis, however often that may be. My realistic goal I gave myself has been to try and aim for every 3 days. That also helps keep me thinking about what I need to be working on in between those posting times to keep hitting that goal. And I also try to interact and have meaningful conversations with people. Without that part, trying to grow a social media following seems pointless. I don’t always follow these things exactly like I want to, but you know, it’s good to have something to aim for!
+  - q: 13
+    type: social
+    links:
+      - label: lightningandarrows.com
+        url: https://www.lightningandarrows.com/
+      - label: "@lightningandarrows"
+        url: https://instagram.com/lightningandarrows
+    note: "@lightningandarrows\r
+
+      (Seriously, send me a message! I’d love to meet you!)"

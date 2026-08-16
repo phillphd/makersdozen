@@ -1,0 +1,62 @@
+name: Derek Moss
+slug: derek-moss
+volume: 55
+date: 2020-10-06
+discipline: Illustration
+accent: gold
+bio: The looks on someone’s face whenever you create something they really enjoy.
+portrait: /images/derek-moss.webp
+gallery:
+  - src: /images/derek-moss-work-1.webp
+    caption: Work by Derek
+    ratio: 450/563
+  - src: /images/derek-moss-work-2.webp
+    caption: Work by Derek
+    ratio: 450/563
+answers:
+  - q: 1
+    type: text
+    body: Derek Moss
+  - q: 2
+    type: text
+    body: The looks on someone’s face whenever you create something they really enjoy.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Nothing will ever be perfect, and there will never be a “right time” to start.
+  - q: 4
+    type: text
+    body: Everything new thing I create is my favorite until the next new thing. Right now it’s my banana bread.
+  - q: 5
+    type: text
+    body: I’m currently branching out into more hands on things like illustration and baking, while design itself is looking to go all digital. We are needing to know not only how to design a brochure, but how to build a website, use social media, do small illustrations, and understand marketing.
+  - q: 6
+    type: text
+    body: I think it’d be fun to collaborate with Musketon. A great illustrator that can put out some pretty powerful illustrations at times.
+  - q: 7
+    type: text
+    body: Cheeseburger and fries.
+  - q: 8
+    type: text
+    body: Laptop and iPad! Everything else can burn.
+  - q: 9
+    type: text
+    body: Over the Garden Wall. It is the only thing I watch once a year.
+  - q: 10
+    type: text
+    body: You can easily tell the difference between a Zwilling and a JA Henkels knife by the whether it has a twin logo or a single logo. Zwilling (meaning twins in German) has 2 figures in the logo, are high quality and made in Germany. Henkels knives have a single figure logo and are designed by Zwilling but are a value brand that are made in different factories around the word. Still good, just less quality.
+  - q: 11
+    type: text
+    body: Baking 100%, it’s what I’m trying right now.
+  - q: 12
+    type: text
+    body: Don’t let social media control your career. It’s just an outlet to share work.
+  - q: 13
+    type: social
+    links:
+      - label: instagram.com/velkyden
+        url: https://www.instagram.com/velkyden/
+      - label: "@velkyden"
+        url: https://instagram.com/velkyden
+    note: "@velkyden"

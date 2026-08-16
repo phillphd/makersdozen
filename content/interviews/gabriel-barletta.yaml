@@ -1,0 +1,61 @@
+name: Gabriel Barletta
+slug: gabriel-barletta
+volume: 58
+date: 2020-10-09
+discipline: Illustration
+accent: green
+bio: Gabriel Barletta / El Grey Ghost
+portrait: /images/gabriel-barletta.webp
+gallery:
+  - src: /images/gabriel-barletta-work-1.webp
+    caption: Work by Gabriel
+    ratio: 500/500
+  - src: /images/gabriel-barletta-work-2.webp
+    caption: Work by Gabriel
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Gabriel Barletta / El Grey Ghost
+  - q: 2
+    type: text
+    body: I've always loved creating worlds through illustration and that has evolved into other creative disciplines.
+  - q: 3
+    type: text
+    body: Learn the basics of running a business. Contracts, taxes, etc. Ultimately though you learn from failing and I've done a lot of learning.
+  - q: 4
+    type: text
+    body: My kids haha! Creatively speaking, I'd probably have to say the TMNT pins. Not because it was anything particularly complex, but it was the first time I worked on something that I sold that wasn't an illustration and I learned a lot from that process. Everything from concept to packaging/shipping. Plus I've made some great friendships and connections because of it.
+  - q: 5
+    type: text
+    body: Not sure about the industry as a whole, but for me, I'm looking to tell more stories from the ground level and surround myself with the talent to see it come to life. I love the creative community and bringing others together. Building a team and giving them a platform has always been extremely fulfilling.
+  - q: 6
+    type: text
+    body: I would love to work with Hayao Miyazaki. His seemingly limitless potential for storytelling and craftmanship blows my mind. I'd work on anything he comes up with.
+  - q: 7
+    type: text
+    body: A pepperoni pizza from Metro Pizza in Las Vegas with a slice of my mother-in-law's cherry cheesecake.
+  - q: 8
+    type: text
+    body: I'd definitely grab the old family photos that haven't been digitally archived. Everything else can be replaced.
+  - q: 9
+    type: text
+    body: The Lord of the Rings trilogy. JRR Tolkien is a master world builder.
+  - q: 10
+    type: lightning
+    style: block
+    body: Package Saver is the name of the little plastic table that goes into the middle of pizza boxes.
+  - q: 11
+    type: text
+    body: Woodworker. I'm pretty sure I'd lose a finger, but it'd be worth it.
+  - q: 12
+    type: text
+    body: I don't have one. I'm horrible at social media and actually have been intentional at spending less time on it. It's been great for connecting with people in the industry I've never met, but definitely prefer socializing in person.
+  - q: 13
+    type: social
+    links:
+      - label: gabrielbarletta.com
+        url: https://gabrielbarletta.com/
+      - label: "@gabebarletta"
+        url: https://instagram.com/gabebarletta
+    note: "@gabebarletta... maybe? You'll figure it out."

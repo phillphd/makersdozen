@@ -1,0 +1,63 @@
+name: Josh Ryan
+slug: josh-ryan
+volume: 54
+date: 2020-10-05
+discipline: Design
+accent: green
+bio: I’ve always loved making thangs, but mostly I wanted a way to get out the ideas in my head and express myself.
+portrait: /images/josh-ryan.webp
+gallery:
+  - src: /images/josh-ryan-work-1.webp
+    caption: Work by Josh
+    ratio: 450/563
+  - src: /images/josh-ryan-work-2.webp
+    caption: Work by Josh
+    ratio: 450/563
+answers:
+  - q: 1
+    type: text
+    body: Josh Ryan
+  - q: 2
+    type: text
+    body: I’ve always loved making thangs, but mostly I wanted a way to get out the ideas in my head and express myself.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Start earlier, think less, and make more stuff.
+  - q: 4
+    type: text
+    body: IsItaHotOne.com because it’s such a goofy idea but it still cracks me up. I also love my cool pop series because it combines my love of pop culture with the nostalgia of getting an ice cream from a truck
+  - q: 5
+    type: text
+    body: I’m not sure, it could be more client work, collaborations, and partnerships. I’m a go with the flow type person.
+  - q: 6
+    type: text
+    body: I don’t collaborate much with other artists. I overthink when I do that so I don’t have any real dream collaborators. I do enjoy collaborating with the amazing Hancock brothers because they have a very free form and encouraging style that cuts through that overthinking.
+  - q: 7
+    type: text
+    body: Bottomless shrimp. I stay alive forever and get to enjoy one of my favorite foods!
+  - q: 8
+    type: text
+    body: My Oh Hello Show autographed can of tuna and business documents
+  - q: 9
+    type: text
+    body: I’m a very repetitive person so I’ll watch/listen to the same things over and over. Real Genius or Hot Rod are probably two I never pass up watching.
+  - q: 10
+    type: text
+    body: Mark Morrison (singer of Return of the Mack) hired an impersonator to do community service for him so he could keep touring.
+  - q: 11
+    type: lightning
+    style: script
+    body: Comedy Writer or Teacher.
+  - q: 12
+    type: text
+    body: I should probably have more intention in planning my posts, but I kind of just post what I’m feeling. I also love treating the caption like a 2000’s LiveJournal and oversharing.
+  - q: 13
+    type: social
+    links:
+      - label: imakethangs.com
+        url: https://imakethangs.com/
+      - label: "@imakethangs"
+        url: https://instagram.com/imakethangs
+    note: "@imakethangs on IG and TikTok"

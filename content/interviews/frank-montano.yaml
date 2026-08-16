@@ -1,0 +1,63 @@
+name: Frank Montano
+slug: frank-montano
+volume: 41
+date: 2020-09-16
+discipline: Illustration
+accent: purple
+bio: Frank Montano aka Feast
+portrait: /images/frank-montano.webp
+gallery:
+  - src: /images/frank-montano-work-1.webp
+    caption: Work by Frank
+    ratio: 500/500
+  - src: /images/frank-montano-work-2.webp
+    caption: Work by Frank
+    ratio: 550/438
+answers:
+  - q: 1
+    type: text
+    body: Frank Montano aka Feast
+  - q: 2
+    type: text
+    body: I was inspired by cartoons and toys at an early age.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Be patient and be consistent.
+  - q: 4
+    type: text
+    body: Besides kids haha it would have to be what I’m currently working on now. My own mini series of handmade toys.
+  - q: 5
+    type: text
+    body: I am currently working on video content that I hope inspires a bigger audience.
+  - q: 6
+    type: text
+    body: From the industry it would probably be Huck Gee for his contributions and inspiration.
+  - q: 7
+    type: text
+    body: All you can eat sushi which would be the death of me.
+  - q: 8
+    type: text
+    body: My grandfathers oil painting sitting above my work space.
+  - q: 9
+    type: text
+    body: Disney’s Hercules
+  - q: 10
+    type: text
+    body: Hard boiled eggs stink while scrambled eggs don’t because the shell traps the hydrogen sulfide in during the cooking process.
+  - q: 11
+    type: lightning
+    style: script
+    body: Professional taste tester.
+  - q: 12
+    type: text
+    body: To share the content I enjoyed making.
+  - q: 13
+    type: social
+    links:
+      - label: feastcorp.com
+        url: http://feastcorp.com/
+      - label: "@frankmontano"
+        url: https://instagram.com/frankmontano
+    note: "@frankmontano and Feastcorp.com"

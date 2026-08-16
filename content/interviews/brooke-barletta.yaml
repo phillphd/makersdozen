@@ -1,0 +1,68 @@
+name: Brooke Barletta
+slug: brooke-barletta
+volume: 57
+date: 2020-10-08
+discipline: Design
+accent: purple
+bio: Brooke Barletta/Cutie Cake • Fox & Raccoon/Designer & Photographer
+portrait: /images/brooke-barletta.webp
+gallery:
+  - src: /images/brooke-barletta-work-1.webp
+    caption: Work by Brooke
+    ratio: 500/500
+  - src: /images/brooke-barletta-work-2.webp
+    caption: Work by Brooke
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Brooke Barletta/Cutie Cake • Fox & Raccoon/Designer & Photographer
+  - q: 2
+    type: text
+    body: I got lost in my imagination often as a kid. When I could no longer play make believe I started to create art in various forms. Around the age of 14 I taught myself how to code websites and that got me started on my path as a web/graphic designer.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Don’t be scared - just do it.
+  - q: 4
+    type: text
+    body: My kids 😝 haha no joke. BUT to answer the actual question - my favorite things I’ve made would have to be the designs and plans for events. The process of creating the digital and print material, to the decor, the menu, the music, and the experience is something that excites me every time. I love creating an experience for people to gather around.
+  - q: 5
+    type: text
+    body: Handmade products
+  - q: 6
+    type: moment
+    accent: blue
+    style: headline
+    quote: J. R. R. Tolkien! Hmm how about a theme park!
+  - q: 7
+    type: text
+    body: I’ll have a steak and shrimp California burrito, fish taco, and lobster with mashed potatoes. Don’t forget the Coca-Cola.
+  - q: 8
+    type: text
+    body: Old photographs from my parents and grandparents, legal documents, and the hard drives.
+  - q: 9
+    type: text
+    body: Lord of the Rings
+  - q: 10
+    type: lightning
+    style: block
+    body: “Coca-Cola” is the second most-known phrase in the world after “OK.”
+  - q: 11
+    type: lightning
+    style: script
+    body: Architect.
+  - q: 12
+    type: text
+    body: I don’t worry about social media too much. The majority of the work we receive is word of mouth. The way we communicate/treat people personally is most memorable. Social media I use as just a preview of what we are doing but the personal conversations is what causes our business to grow.
+  - q: 13
+    type: social
+    links:
+      - label: cutiecakeshop.com
+        url: http://cutiecakeshop.com/
+      - label: "@cutiecakeshop"
+        url: https://instagram.com/cutiecakeshop
+      - label: "@_foxandraccoon"
+        url: https://instagram.com/_foxandraccoon
+    note: "@cutiecakeshop @_foxandraccoon"

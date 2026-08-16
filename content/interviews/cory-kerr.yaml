@@ -1,0 +1,59 @@
+name: Cory Kerr
+slug: cory-kerr
+volume: 47
+date: 2020-09-24
+discipline: Video
+accent: gold
+bio: I don’t feel right if I’m not creating.
+portrait: /images/cory-kerr.webp
+gallery:
+  - src: /images/cory-kerr-work-1.webp
+    caption: Work by Cory
+    ratio: 400/647
+  - src: /images/cory-kerr-work-2.webp
+    caption: Work by Cory
+    ratio: 450/583
+answers:
+  - q: 1
+    type: text
+    body: Cory Kerr
+  - q: 2
+    type: text
+    body: I don’t feel right if I’m not creating. People are not built to be passive, we are numbed into inactivity, it’s not our natural state.
+  - q: 3
+    type: text
+    body: Know when to be critical. Criticizing your work too early in the process will kill your project.
+  - q: 4
+    type: text
+    body: I made an animation of the first amendment being beaten by police in the style of school house rock. I enjoy creating things that make people question their assumptions, cause people to think, or challenge hypocrisy.
+  - q: 5
+    type: text
+    body: Indie animation will boom. With everything being automated, things that still require human touch will be more valued. That’s why there was a hand lettering boom recently. The technology that allows people to animate is becoming affordable and available; now the creative uses of that tech will begin to shine.
+  - q: 6
+    type: text
+    body: Gorgo, Spartan Queen. We know so little about her, but the female Spartans were literate, fierce warriors in an age when women were not allowed to do anything. I’d love to read what she wrote or do a video interview with her. She was married to Leonidas of the 300 Spartans and seemed to play a pivotal role that has been lost in historic record.
+  - q: 7
+    type: text
+    body: I don’t care. Food is the thing to make the hunger pains go away.
+  - q: 8
+    type: text
+    body: I’d grab as much of the original comic art in my walls as I could
+  - q: 9
+    type: text
+    body: "Ahhhhhh... I have trouble choosing answers for questions like this... so many different things based on my mood and situation... the comics Limbo, Contract with God, and PRJ. Movies 300, King Arthur: legend of the sword,"
+  - q: 10
+    type: text
+    body: "Ancient cultures would build myths around dead bodies. Vampires were largely based on a corpse’s gums and skin receding making it seem as though they’re teeth and fingernails have grown. The best is the Viking zombie myth: the draugr is an undead creature that can change its size and mass, has a head of seaweed, walks through walks, and hunts those that wronged it in life. Draugr can be prevented by sucking needles into the feet, tying their big toes together or bricking up the door to the tomb."
+  - q: 11
+    type: lightning
+    style: script
+    body: Ummmm... writer?.
+  - q: 12
+    type: text
+    body: Share interesting things I’m working on. Try to use WIP posts enough to drive interest in the finished post. Teach and add value wherever and however I can
+  - q: 13
+    type: social
+    links:
+      - label: corykerr.com
+        url: https://www.corykerr.com/
+    note: corykerr.com and linktr.ee/corykerr

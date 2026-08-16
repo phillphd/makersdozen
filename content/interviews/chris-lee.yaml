@@ -1,0 +1,65 @@
+name: Chris Lee
+slug: chris-lee
+volume: 16
+date: 2020-08-12
+discipline: Design
+accent: blue
+bio: Chris Lee / The Beast Is Back
+portrait: /images/chris-lee.webp
+gallery:
+  - src: /images/chris-lee-work-1.webp
+    caption: Work by Chris
+    ratio: 500/500
+  - src: /images/chris-lee-work-2.webp
+    caption: Work by Chris
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Chris Lee / The Beast Is Back
+  - q: 2
+    type: text
+    body: The love of the process of turning an idea into something tangible.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Be prepared to work harder than you think you'll have to.
+  - q: 4
+    type: text
+    body: "I've really enjoyed all the sculptural side projects I've completed. I'm particularly fond of the wooden whale. This project had a lot of hiccups which required extra elbow grease, but it was the first project that really let me play in all the arenas that interest me: character design, model making, and package design."
+  - q: 5
+    type: text
+    body: I think the pandemic really has changed everything. Everyone's situation is unique and the subtle (or major tweaks) to their career path will have be addressed based on what they need for themselves in this ever-changing world. I honestly don't know what's going to come next, but I'm just trying to stay the course.
+  - q: 6
+    type: text
+    body: I really would love to brand an independently owned cafe or burger shop.
+  - q: 7
+    type: text
+    body: Nachos with the works.
+  - q: 8
+    type: text
+    body: My external hard drives.
+  - q: 9
+    type: text
+    body: Teenage Mutant Ninja Turtles
+  - q: 10
+    type: lightning
+    style: block
+    body: A giant squid's eye is the size of a dinner plate.
+  - q: 11
+    type: text
+    body: A marine biologist working at an aquarium.
+  - q: 12
+    type: text
+    body: I don't really have one. I just post when I have something fun to share.
+  - q: 13
+    type: social
+    links:
+      - label: thebeastisback.com
+        url: https://www.thebeastisback.com
+      - label: "@thebeastisback"
+        url: https://instagram.com/thebeastisback
+      - label: "@thebeast_isback"
+        url: https://twitter.com/thebeast_isback
+    note: "@thebeastisback on Instagram and @thebeast_isback on Twitter."

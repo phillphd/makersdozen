@@ -1,0 +1,64 @@
+name: Anna Clark
+slug: anna-clark
+volume: 25
+date: 2020-08-25
+discipline: Illustration
+accent: purple
+bio: Anna Clark / Pretend Friends
+portrait: /images/anna-clark.webp
+gallery:
+  - src: /images/anna-clark-work-1.webp
+    caption: Work by Anna
+    ratio: 626/500
+  - src: /images/anna-clark-work-2.webp
+    caption: Work by Anna
+    ratio: 500/413
+answers:
+  - q: 1
+    type: text
+    body: Anna Clark / Pretend Friends
+  - q: 2
+    type: text
+    body: Not sure it was really one thing. I’ve always gravitated towards being creative and making things with my hands.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Just start. You’ll figure it out as you go along.
+  - q: 4
+    type: text
+    body: Probably our first published children’s book. It was always something we wanted to work on and it’s exciting to be on people’s bookshelves.
+  - q: 5
+    type: text
+    body: I never know what’s next but that’s what makes it fun. I’m just focused on making new things for Pretend Friends, whether that’s personal projects like the Tiki Birds or working with new clients.
+  - q: 6
+    type: text
+    body: I would love to watch Mary Blair work. I would probably just hand her paintbrushes or something.
+  - q: 7
+    type: text
+    body: My aunt’s coconut cream pie.
+  - q: 8
+    type: text
+    body: Boring answer but probably my hard drive.
+  - q: 9
+    type: text
+    body: It’s a small world. No matter how many times I’ve been on it I’m always discovering new details, color combinations, and patterns.
+  - q: 10
+    type: lightning
+    style: block
+    body: Alfred Hitchcock didn’t have a bellybutton.
+  - q: 11
+    type: lightning
+    style: script
+    body: Probably teaching.
+  - q: 12
+    type: text
+    body: Not much of a strategy. We just post somewhat often and when we have something fun to share.
+  - q: 13
+    type: social
+    links:
+      - label: wearepretendfriends.com
+        url: https://wearepretendfriends.com
+      - label: "@wearepretendfriends"
+        url: https://instagram.com/wearepretendfriends
+    note: "@wearepretendfriends"

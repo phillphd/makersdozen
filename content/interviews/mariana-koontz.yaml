@@ -1,0 +1,63 @@
+name: Mariana Koontz
+slug: mariana-koontz
+volume: 11
+date: 2020-08-05
+discipline: Illustration
+accent: gold
+bio: Mariana Koontz / land + world / graphic designer + illustrator
+portrait: /images/mariana-koontz.webp
+gallery:
+  - src: /images/mariana-koontz-work-1.webp
+    caption: Work by Mariana
+    ratio: 500/500
+  - src: /images/mariana-koontz-work-2.webp
+    caption: Work by Mariana
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Mariana Koontz / land + world / graphic designer + illustrator
+  - q: 2
+    type: text
+    body: I wanted to be a part of the Disney art community because, well, I’m a big Disney nerd.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Take your time, pay attention and draw every day. Also think BIG.
+  - q: 4
+    type: text
+    body: I don't have a favorite because it changes all the time. What I love today, I will rip to pieces tomorrow. What I didn't finish, I'll try to work on it some more. Mostly the pieces where I feel I've combined the colors just right make me the happiest.
+  - q: 5
+    type: text
+    body: My this-would-be-so-cool moment would be being in an exhibit next to a bunch of illustrators and designers I admire. Illustrating a children's book is also on my list.
+  - q: 6
+    type: text
+    body: Luke Flowers or Joey Chou. But not to work with them. (Hell no, that’s way too intimidating). Just to watch them work... in the least creepy way possible.
+  - q: 7
+    type: text
+    body: Disneyland churro, Mickey waffles, breakfast tacos, dole whip, Mickey ice cream bar and then another churro.
+  - q: 8
+    type: text
+    body: Sketchbook, iPad, art books and colored pencils in one swoop.
+  - q: 9
+    type: text
+    body: Alice in Wonderland and all the characters and elements from that movie.
+  - q: 10
+    type: lightning
+    style: block
+    body: My right thumb is missing a knuckle. TA DA!!
+  - q: 11
+    type: text
+    body: Acting. I practiced Colgate commercials in the bathroom mirror when I was a little girl so obviously my choice would be acting.
+  - q: 12
+    type: text
+    body: Be genuinely kind to people and to yourself.
+  - q: 13
+    type: social
+    links:
+      - label: landandworld.com
+        url: https://landandworld.com
+      - label: "@landandworld"
+        url: https://instagram.com/landandworld
+    note: "@landandworld on the gram"

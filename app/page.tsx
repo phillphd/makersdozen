@@ -14,6 +14,9 @@ export default function ArchivePage() {
   const interviews = getAllInterviews();
   const featured = interviews[0];
   const catalog = interviews.slice(1);
+  const sinceYear = interviews[interviews.length - 1].date.slice(0, 4);
+  const isFreshToday =
+    featured.date === new Date().toISOString().slice(0, 10);
 
   const cards: CardData[] = catalog.map((i) => ({
     slug: i.slug,
@@ -53,8 +56,7 @@ export default function ArchivePage() {
           Every dozen.
         </h1>
         <p className={styles.heroLede}>
-          {interviews.length} interviews served fresh since 2024 — the same
-          thirteen questions, a brand-new maker every day.
+          {`${interviews.length} interviews served fresh since ${sinceYear} — the same thirteen questions, a brand-new maker every time.`}
         </p>
         <div className={styles.heroArt}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -108,7 +110,7 @@ export default function ArchivePage() {
                   VOL. {featured.volumeLabel}
                 </span>
                 <span className={styles.freshDate}>
-                  FRESH TODAY — {featured.dateLong}
+                  {`${isFreshToday ? "FRESH TODAY" : "LATEST DOZEN"} — ${featured.dateLong}`}
                 </span>
               </div>
               <p className={styles.sayHello}>say hello to</p>

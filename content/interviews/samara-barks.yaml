@@ -1,0 +1,66 @@
+name: Samara Barks
+slug: samara-barks
+volume: 8
+date: 2020-07-31
+discipline: Illustration
+accent: blue
+bio: Samara (Sam) Barks/ Mixed Hues/ Owner and artist
+portrait: /images/samara-barks.webp
+gallery:
+  - src: /images/samara-barks-work-1.webp
+    caption: Work by Samara
+    ratio: 600/752
+  - src: /images/samara-barks-work-2.webp
+    caption: Work by Samara
+    ratio: 600/600
+answers:
+  - q: 1
+    type: text
+    body: Samara (Sam) Barks/ Mixed Hues/ Owner and artist
+  - q: 2
+    type: text
+    body: I've always been one. I was raised in a creative household. My mother is an artist. She not only encouraged my art, but she taught me how to sew and craft just about anything.
+  - q: 3
+    type: text
+    body: Keep practicing and concentrate only a couple things at a time. Learn to master 1-2 things before picking up something new.
+  - q: 4
+    type: text
+    body: I have no idea! I've made so many things, I can't pinpoint just one.
+  - q: 5
+    type: text
+    body: Who knows! I work in so many different mediums as a multidisciplinary artist.
+  - q: 6
+    type: text
+    body: Ernie Barnes. I'd love to work on a wall-sized painting with him.
+  - q: 7
+    type: text
+    body: A tub full of macaroni and cheese.
+  - q: 8
+    type: text
+    body: My wacom, and my stack of sketchbooks. I can replace the tools, but I cherish my work.
+  - q: 9
+    type: text
+    body: Nightmare Before Christmas
+  - q: 10
+    type: lightning
+    style: block
+    body: Ants farm aphids to produce food for them.
+  - q: 11
+    type: lightning
+    style: script
+    body: Landscaper or farmer.
+  - q: 12
+    type: text
+    body: I post when I have something to say or share. I know a lot of social media experts say post every day to be relevant and seen, but I just can't post for posting's sake. I post when I feel I have something to share.
+  - q: 13
+    type: social
+    links:
+      - label: mixedhues.com
+        url: https://www.mixedhues.com/
+      - label: "@Mixed_Hues"
+        url: https://instagram.com/Mixed_Hues
+    note: "https://www.mixedhues.com/\r
+
+      Insta: @Mixed_Hues\r
+
+      FB: MixedHues"

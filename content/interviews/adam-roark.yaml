@@ -1,0 +1,64 @@
+name: Adam Roark
+slug: adam-roark
+volume: 29
+date: 2020-08-31
+discipline: Video
+accent: purple
+bio: Adam Roark / Christ Place Church / Design Lead
+portrait: /images/adam-roark.webp
+gallery:
+  - src: /images/adam-roark-work-1.webp
+    caption: Work by Adam
+    ratio: 570/500
+  - src: /images/adam-roark-work-2.webp
+    caption: Work by Adam
+    ratio: 600/450
+answers:
+  - q: 1
+    type: text
+    body: Adam Roark / Christ Place Church / Design Lead
+  - q: 2
+    type: text
+    body: Love of drawing from an early age from my mom and engineering from my dad
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Learn the difference between art and design.
+  - q: 4
+    type: text
+    body: A stop motion style animation announcement video. It was the culmination of a lot of my passions.
+  - q: 5
+    type: text
+    body: Gamifying and/or animating
+  - q: 6
+    type: text
+    body: C.S. Lewis. Illustrate one of His books or make a video game together.
+  - q: 7
+    type: text
+    body: Beef stroganoff
+  - q: 8
+    type: text
+    body: Messenger bag with laptops and hard drives. Legal documents.
+  - q: 9
+    type: text
+    body: The Chronicles of Narnia.
+  - q: 10
+    type: lightning
+    style: block
+    body: A pregnant goldfish is called a twit.
+  - q: 11
+    type: lightning
+    style: script
+    body: Industrial engineer.
+  - q: 12
+    type: text
+    body: I don’t use it much. It feels like an exercise in narcissism and I’ve had more luck by word of mouth and a portfolio.
+  - q: 13
+    type: social
+    links:
+      - label: dribbble.com/adamroark
+        url: https://dribbble.com/adamroark
+      - label: "@adamroarkdesign"
+        url: https://instagram.com/adamroarkdesign
+    note: "@adamroarkdesign"

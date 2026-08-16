@@ -1,0 +1,69 @@
+name: Addison Foote
+slug: addison-foote
+volume: 49
+date: 2020-09-28
+discipline: Design
+accent: purple
+bio: Addison Foote / Freelance Sports Designer
+portrait: /images/addison-foote.webp
+gallery:
+  - src: /images/addison-foote-work-1.webp
+    caption: Work by Addison
+    ratio: 450/563
+  - src: /images/addison-foote-work-2.webp
+    caption: Work by Addison
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Addison Foote / Freelance Sports Designer
+  - q: 2
+    type: text
+    body: I collected basketball cards growing up and always admired the artwork on the cards which is what got me interested in design. I’ve always loved sports, so it’s been a natural motivation for me since I love the subject that I design around.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Work on more personal projects and try to learn as much as possible as early as possible.
+  - q: 4
+    type: text
+    body: Probably a John Stockton Birthday graphic that I got to make for the NBA. John Stockton was my favorite player to watch growing up and I also learned a lot about 3D while working on it.
+  - q: 5
+    type: text
+    body: Things change so fast, I just hope to keep up! I just want to continue learning and expand my skill set into other areas of design by learning more 3D and animation.
+  - q: 6
+    type: text
+    body: That’s a tough one! There are so many great artists that I would love to work with. It would be great to work with someone like Ben Barnes to see how his branding process and approach works or with a 3D artist like Tak Wong to learn more about 3D and animation.
+  - q: 7
+    type: text
+    body: Well this sucks...I guess I’ll take a pork burrito from Cafe Rio
+  - q: 8
+    type: text
+    body: My Teenage Mutant Ninja Turtles toys 🐢
+  - q: 9
+    type: text
+    body: Space Jam
+  - q: 10
+    type: lightning
+    style: block
+    body: Two lefts don’t make a right, but three do!
+  - q: 11
+    type: text
+    body: If it can be completely unrealistic, I’d love to play in the NBA.
+  - q: 12
+    type: text
+    body: Social media has given me the opportunity to work with so many great people and companies. I’ve had a lot of lucky breaks from posting my work on different platforms, but right now I don’t really have a strategy. I personally don’t focus too much on what, when, and how often I post. I just post when I make something that I like.
+  - q: 13
+    type: social
+    links:
+      - label: addisonfoote.com
+        url: http://addisonfoote.com/
+      - label: "@addison.foote"
+        url: https://twitter.com/addison.foote
+      - label: "@addisonfoote"
+        url: https://twitter.com/addisonfoote
+    note: "Instagram - @addison.foote\r
+
+      Twitter - @addisonfoote\r
+
+      Behance - behance.net/AddisonFoote"

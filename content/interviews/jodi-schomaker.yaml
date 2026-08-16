@@ -1,0 +1,70 @@
+name: Jodi Schomaker
+slug: jodi-schomaker
+volume: 23
+date: 2020-08-21
+discipline: Illustration
+accent: gold
+bio: Jodi Schomaker / Discovery World / Designer
+portrait: /images/jodi-schomaker.webp
+gallery:
+  - src: /images/jodi-schomaker-work-1.webp
+    caption: Work by Jodi
+    ratio: 500/500
+  - src: /images/jodi-schomaker-work-2.webp
+    caption: Work by Jodi
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: Jodi Schomaker / Discovery World / Designer
+  - q: 2
+    type: text
+    body: Been crafting and drawing since I was a tiny human, I can’t imagine doing anything else that would feel as satisfying.
+  - q: 3
+    type: text
+    body: Don’t be so hard on yourself, you’ll always be learning and growing. Be careful with blades and box cutters, you only have so many fingers.
+  - q: 4
+    type: text
+    body: "Just one? Anything interactive. Recently it’s been a 3D glasses giant portrait trading cards of lesser known STEM professionals- mainly women and POC. Watching kids interact with these portraits in a fun way but also discovering people they may have known nothing about is very rewarding. \r
+
+      \r
+
+      However, I made a shark cutout out of cardboard and cheap paint for a party once, that brought lots of joy."
+  - q: 5
+    type: text
+    body: With the pandemic, it’s shifting to more individual interactive and less close proximity with groups. Adjusting how interactive design is brought to viewers and museum goers. Combining large displays with personal context that can be downloaded or small takeaways to allow distance.
+  - q: 6
+    type: text
+    body: Amy Sedaris. I would hit glue googly eyes everywhere or crochet anything for that woman.
+  - q: 7
+    type: text
+    body: "They finally got me...\r
+
+      Sushi and donuts."
+  - q: 8
+    type: text
+    body: 1940’s Singer Featherweight sewing machine, decorative owl lamp I found on the side of the road
+  - q: 9
+    type: text
+    body: Kids in the Hall
+  - q: 10
+    type: lightning
+    style: block
+    body: Frogs have tiny teeth
+  - q: 11
+    type: lightning
+    style: script
+    body: Park ranger, I love camping and hiking.
+  - q: 12
+    type: text
+    body: In theory, post on a semi-regular basis. Admittedly, I’m not one to preach since it post my work so infrequently.
+  - q: 13
+    type: social
+    links:
+      - label: jodischomaker.com
+        url: https://jodischomaker.com
+      - label: "@jodazzles"
+        url: https://instagram.com/jodazzles
+    note: "Instagram? If you want lots of cats, garden stuff, and wigs intermingled with random work.\r
+
+      @jodazzles"

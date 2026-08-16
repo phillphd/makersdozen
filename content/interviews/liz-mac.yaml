@@ -1,0 +1,61 @@
+name: Liz Mac
+slug: liz-mac
+volume: 28
+date: 2020-08-28
+discipline: Illustration
+accent: blue
+bio: My name is Liz Mac and I own Liz Mac Illustration and Design!
+portrait: /images/liz-mac.webp
+gallery:
+  - src: /images/liz-mac-work-1.webp
+    caption: Work by Liz
+    ratio: 500/500
+  - src: /images/liz-mac-work-2.webp
+    caption: Work by Liz
+    ratio: 500/500
+answers:
+  - q: 1
+    type: text
+    body: My name is Liz Mac and I own Liz Mac Illustration and Design!
+  - q: 2
+    type: text
+    body: I started taking drawing more seriously about 6 years ago. At that time, I started hanging out more with people who also made art! Eventually I decided to go to Weapons of Mass Creation with a close friend of mine. I had never been to a design conference before. I didn’t know anything about anything! But that weekend taught me so much. Four months later I left my job and became a full time artist.
+  - q: 3
+    type: moment
+    accent: purple
+    style: script
+    quote: Save more money. Do the long boring work. Slow is fast. Learn patience.
+  - q: 4
+    type: text
+    body: It’s not really my favourite piece, or even my top 5, BUT, I got to illustrate William Shatner for Canadian National Geographic magazine. I’m a massive Star Trek fan and knowing that Shatner was going to see my art was so cool!
+  - q: 5
+    type: text
+    body: Good question. I flip back and forth between illustration and graphic design work, but fundamentally I think those futures are similar. While corporate gigs may disappear I think we’ll see a lot more private investors and small businesses hopping on board the visual-arts train.
+  - q: 6
+    type: text
+    body: Good GRAVY. This is silly but it would absolutely be David Bowie. I would obviously have loved to do an album cover illustration for him, but, barring that, I just think it would be fun to work on a giant painting together. The man did everything!
+  - q: 7
+    type: text
+    body: There’s a place nearby me that does the best chicken parm on earth. So def that. With an entire loaf of garlic bread (extra extra EXTRA garlic). A Caesar salad. And a bottle of red wine. Heck make it two bottles.
+  - q: 8
+    type: text
+    body: My iPad!
+  - q: 9
+    type: text
+    body: The ballroom scene from The Labyrinth. I saw it when I was very young. It was the first time something beautiful scared me, which was such a complicated emotion that it still moves me to this day.
+  - q: 10
+    type: lightning
+    style: block
+    body: Your foot is the same length as your forearm
+  - q: 11
+    type: text
+    body: I think I’d be pretty great at interior design
+  - q: 12
+    type: text
+    body: Twitter is who I am. Instagram is what I make.
+  - q: 13
+    type: social
+    links:
+      - label: lizmacdraws.com
+        url: http://lizmacdraws.com
+    note: All of my social media, including my website, is lizmacdraws!
